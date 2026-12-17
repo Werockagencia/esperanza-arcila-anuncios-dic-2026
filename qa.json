@@ -1,0 +1,148 @@
+{
+ "esperanza_ad-b-arbol-libreta-arbol_2026-12-19_v1_4x5": {
+  "minFont": 38,
+  "errores": [],
+  "avisos": [],
+  "kb": 464
+ },
+ "esperanza_ad-a-cuatro-libretas_2026-12-19_v1_9x16": {
+  "minFont": 38,
+  "errores": [],
+  "avisos": [],
+  "kb": 442
+ },
+ "esperanza_ad-a-cuatro-libretas_2026-12-19_v1_4x5": {
+  "minFont": 38,
+  "errores": [],
+  "avisos": [],
+  "kb": 431
+ },
+ "esperanza_ad-a-cuatro-libretas_2026-12-19_v1_1x1": {
+  "minFont": 38,
+  "errores": [
+   "choque de textos: \"$45.000\" con \"cada una\""
+  ],
+  "avisos": [],
+  "kb": 400
+ },
+ "esperanza_ad-b-colibri-libreta-colibri_2026-12-19_v1_1x1": {
+  "minFont": 38,
+  "errores": [],
+  "avisos": [],
+  "kb": 329
+ },
+ "esperanza_ad-b-arbol-libreta-arbol_2026-12-19_v1_9x16": {
+  "minFont": 38,
+  "errores": [],
+  "avisos": [],
+  "kb": 439
+ },
+ "esperanza_ad-b-arbol-libreta-arbol_2026-12-19_v1_1x1": {
+  "minFont": 38,
+  "errores": [],
+  "avisos": [],
+  "kb": 354
+ },
+ "esperanza_ad-b-colibri-libreta-colibri_2026-12-19_v1_4x5": {
+  "minFont": 38,
+  "errores": [],
+  "avisos": [],
+  "kb": 431
+ },
+ "esperanza_ad-b-colibri-libreta-colibri_2026-12-19_v1_9x16": {
+  "minFont": 38,
+  "errores": [],
+  "avisos": [],
+  "kb": 400
+ },
+ "esperanza_ad-b-delfin-libreta-delfin_2026-12-19_v1_1x1": {
+  "minFont": 38,
+  "errores": [],
+  "avisos": [],
+  "kb": 358
+ },
+ "esperanza_ad-b-delfin-libreta-delfin_2026-12-19_v1_9x16": {
+  "minFont": 38,
+  "errores": [],
+  "avisos": [],
+  "kb": 442
+ },
+ "esperanza_ad-b-delfin-libreta-delfin_2026-12-19_v1_4x5": {
+  "minFont": 38,
+  "errores": [],
+  "avisos": [],
+  "kb": 477
+ },
+ "esperanza_ad-b-dinosaurio-libreta-dinosaurio_2026-12-19_v1_1x1": {
+  "minFont": 38,
+  "errores": [],
+  "avisos": [],
+  "kb": 339
+ },
+ "esperanza_ad-b-dinosaurio-libreta-dinosaurio_2026-12-19_v1_9x16": {
+  "minFont": 38,
+  "errores": [],
+  "avisos": [],
+  "kb": 422
+ },
+ "esperanza_ad-b-dinosaurio-libreta-dinosaurio_2026-12-19_v1_4x5": {
+  "minFont": 38,
+  "errores": [],
+  "avisos": [],
+  "kb": 449
+ },
+ "esperanza_ad-c-solo-22_2026-12-19_v1_4x5": {
+  "minFont": 38,
+  "errores": [],
+  "avisos": [],
+  "kb": 347
+ },
+ "esperanza_ad-d-juntas-menos_2026-12-19_v1_1x1": {
+  "minFont": 38,
+  "errores": [],
+  "avisos": [],
+  "kb": 515
+ },
+ "esperanza_ad-c-solo-22_2026-12-19_v1_1x1": {
+  "minFont": 38,
+  "errores": [],
+  "avisos": [],
+  "kb": 290
+ },
+ "esperanza_ad-d-juntas-menos_2026-12-19_v1_4x5": {
+  "minFont": 38,
+  "errores": [],
+  "avisos": [],
+  "kb": 630
+ },
+ "esperanza_ad-c-solo-22_2026-12-19_v1_9x16": {
+  "minFont": 38,
+  "errores": [],
+  "avisos": [],
+  "kb": 422
+ },
+ "esperanza_ad-e-ano-por-escribir_2026-12-19_v1_4x5": {
+  "minFont": 38,
+  "errores": [],
+  "avisos": [],
+  "kb": 556
+ },
+ "esperanza_ad-e-ano-por-escribir_2026-12-19_v1_1x1": {
+  "minFont": 38,
+  "errores": [],
+  "avisos": [],
+  "kb": 390
+ },
+ "esperanza_ad-e-ano-por-escribir_2026-12-19_v1_9x16": {
+  "minFont": 38,
+  "errores": [],
+  "avisos": [],
+  "kb": 639
+ },
+ "esperanza_ad-d-juntas-menos_2026-12-19_v1_9x16": {
+  "minFont": 38,
+  "errores": [],
+  "avisos": [],
+  "kb": 626
+ }
+}

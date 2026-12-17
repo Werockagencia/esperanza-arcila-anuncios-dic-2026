@@ -1,0 +1,55 @@
+/* Esperanza Arcila · anuncios estáticos de la libreta · diciembre 2026
+   Sistema de la parrilla dic-ene (ea2.css) y de los mockups del comité del 17 dic:
+   Fraunces (SOFT, WONK) + Manrope + Caveat; tinta #2B1D17 sobre crema #FBF6EE; color por portada.
+   Fotos de producto siempre como lámina 3:4 completa, sin recorte, sin fundidos y sin texto encima.
+   Ninguna letra por debajo de 36 px a 1080 de ancho. */
+@font-face{font-family:Fraunces;src:url(fonts/Fraunces.ttf) format('truetype');font-weight:100 900;font-style:normal}
+@font-face{font-family:Fraunces;src:url(fonts/Fraunces-Italic.ttf) format('truetype');font-weight:100 900;font-style:italic}
+@font-face{font-family:Manrope;src:url(fonts/Manrope.ttf) format('truetype');font-weight:200 800}
+@font-face{font-family:Caveat;src:url(fonts/Caveat.ttf) format('truetype');font-weight:400 700}
+:root{--cream:#FBF6EE;--paper:#F4EBDD;--line:#E2D4BF;--ink:#2B1D17;--ink2:#4A3A31;--muted:#76655A;
+  --teal:#1FA898;--tealD:#0E7C70;--pink:#E8418A;--orange:#F06A1E;--purple:#7A3E9A;--yellow:#F2B11B;--wine:#5C1F2E;--blue:#3E7CC0;--gold:#FFD36B;
+  --serif:"Fraunces",Georgia,serif;--sans:"Manrope",system-ui,sans-serif;--hand:"Caveat",cursive}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#000}
+body{overflow:hidden}
+.ad{position:relative;width:1080px;overflow:hidden;background:var(--bg,var(--cream));color:var(--fg,var(--ink));font-family:var(--sans);-webkit-font-smoothing:antialiased}
+.f45{height:1350px}.f11{height:1080px}.f916{height:1920px}
+.ad>*{position:absolute}
+
+/* marca */
+.brand{display:flex;align-items:center;gap:16px;font:600 38px/1 var(--serif);font-variation-settings:"SOFT" 100,"WONK" 1;letter-spacing:-.01em;z-index:30;white-space:nowrap}
+.brand img{width:66px;height:66px;display:block}
+
+/* tipografía */
+.h{font-family:var(--serif);font-weight:600;font-variation-settings:"SOFT" 100,"WONK" 1;letter-spacing:-.022em;line-height:.98;z-index:10;text-wrap:balance}
+.price{font-family:var(--serif);font-weight:700;font-variation-settings:"SOFT" 50,"WONK" 0;letter-spacing:-.035em;line-height:.8;white-space:nowrap;z-index:10}
+.note{font-family:var(--hand);font-weight:700;line-height:1;z-index:10;white-space:nowrap}
+.txt{font:600 38px/1.3 var(--sans);z-index:10}
+.txt b{font-weight:800}
+.name{font:600 38px/1.08 var(--serif);font-variation-settings:"SOFT" 100,"WONK" 1;letter-spacing:-.01em;z-index:10}
+.strike{font:600 38px/1 var(--sans);text-decoration:line-through;text-decoration-thickness:3px;white-space:nowrap;z-index:10}
+.cprice{font:700 64px/1 var(--serif);font-variation-settings:"SOFT" 50,"WONK" 0;letter-spacing:-.03em;white-space:nowrap;z-index:10}
+.list{display:flex;flex-direction:column;gap:14px;z-index:10}
+.list div{display:flex;align-items:baseline;gap:18px;font:600 38px/1.22 var(--sans)}
+.list i{flex:none;width:16px;height:16px;border-radius:50%;background:var(--dot,currentColor);transform:translateY(-5px)}
+
+/* lámina 3:4 completa */
+.card{z-index:6;border-radius:16px;overflow:hidden;background:#fff;
+  box-shadow:0 2px 4px rgba(30,18,12,.10),0 30px 60px -28px rgba(30,18,12,.55)}
+.card img{width:100%;height:100%;object-fit:contain;display:block}
+.card.fig{background:#d6d2cc}
+.card.ph{background:#e9e4dc}
+
+/* banda final */
+.band{left:0;right:0;bottom:0;z-index:25;display:flex;align-items:center;justify-content:space-between;gap:32px;padding:0 64px}
+.band .bt{display:flex;flex-direction:column;gap:10px;min-width:0}
+.band .b1{font:600 50px/1 var(--serif);font-variation-settings:"SOFT" 100,"WONK" 1;letter-spacing:-.015em;white-space:nowrap}
+.band .b2{font:700 38px/1.1 var(--sans);white-space:nowrap;opacity:.92}
+.pill{display:inline-flex;align-items:center;gap:16px;font:800 40px/1 var(--sans);padding:26px 38px 26px 32px;border-radius:999px;white-space:nowrap;flex:none}
+.pill svg{width:48px;height:48px;display:block;flex:none}
+
+/* lenguaje gráfico del isotipo: comas de pincel, puntos y destellos */
+.deco{z-index:1;pointer-events:none}
+.deco svg{display:block;width:100%;height:100%;overflow:visible}
+.rule{height:3px;z-index:10;border-radius:2px}
