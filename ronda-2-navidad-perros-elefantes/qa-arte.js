@@ -7,7 +7,7 @@ const NOTAS = {
   'n1:1x1': 'Lámina a la izquierda, titular, medidas y "Pintado a mano" a la derecha; "Pinto a pedido, entrega, cupos" en tres renglones sin chocar con el botón.',
   'n1:9x16': 'Texto dentro de la zona segura; precio y botón antes de la franja inferior.',
   'n2:4x5': 'Dos vistas del mismo Árbol, rótulos De frente y De lado; precio único.',
-  'n2:1x1': 'Titular en una línea; las dos láminas del mismo tamaño.',
+  'n2:1x1': 'Titular «Lo pinto rama por rama» en una línea; las dos láminas del mismo tamaño.',
   'n2:9x16': 'Entrega, precio y botón agrupados al pie de las láminas.',
   'n3:4x5': 'Combo legible: precios de cada pieza, nota de llegada de la libreta y tachado solo sobre $172.500.',
   'n3:1x1': 'Nota "La libreta llega el 23 por la tarde" visible antes del precio del combo.',

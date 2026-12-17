@@ -64,6 +64,7 @@ ${c.titulos.map((t, i) => `${i + 1}. (${t.length}) ${t}`).join('\n')}
 `);
   }
   out.push(`## Notas para quien monte los anuncios
+- Video primero: en cada conjunto (Navidad, Perros, Elefantes) el anuncio principal es el video de Esperanza pintando (4:5 y 9:16, lo prepara la sesión de video). Estas imágenes van como variantes de apoyo en el mismo conjunto y Meta reparte la entrega entre todas. La prueba se mide por conjunto, no por anuncio.
 - Un anuncio por concepto con sus tres imágenes: 4:5 para feed, 1:1 para columna y Marketplace, 9:16 para historias y reels (personalización de recurso por ubicación). No subir una sola imagen y dejar que Meta la recorte.
 - Campaña A, Navidad (objetivo conversaciones de WhatsApp, Cajicá, Chía y Bogotá): N1 a N5. Remarketing: N1, N4 y N5.
 - Prueba B: conjunto Perros (P1 y P2) y conjunto Elefantes (E1 y E2), mismo presupuesto diario, mismo público, mismas ubicaciones. Se decide a las 72 horas por costo por conversación iniciada; el ganador se lleva el presupuesto.

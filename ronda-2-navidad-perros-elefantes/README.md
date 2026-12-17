@@ -11,7 +11,7 @@ La estrategia está en `comite-17-dic/ESTRATEGIA-SEMANA-NAVIDAD.md` (carpeta loc
 | Concepto | Grupo | Pieza | Precio |
 |---|---|---|---|
 | N1 Un regalo pintado a mano | Campaña A · Árbol | Árbol de Navidad | $127.500 |
-| N2 Lo pinté rama por rama | Campaña A · Árbol | Árbol de frente y de lado | $127.500 |
+| N2 Lo pinto rama por rama | Campaña A · Árbol | Árbol de frente y de lado | $127.500 |
 | N3 El Árbol y su libreta | Campaña A · Árbol | Combo Árbol más libreta Árbol | $155.000 (por separado $172.500) |
 | N4 Noches de diciembre | Campaña A · Media Luna | Media Luna Navideña | $127.500 |
 | N5 La Navidad en dos piezas | Campaña A · Media Luna | Árbol y Media Luna | $127.500 cada una |
@@ -30,8 +30,9 @@ Precios consultados en vivo en la tienda el 17 de diciembre.
 ## Cómo se monta en Meta
 
 - Objetivo: conversaciones de WhatsApp. Cajicá, Chía y Bogotá.
+- Video primero: en cada conjunto el anuncio principal es un video de Esperanza pintando (4:5 y 9:16, lo prepara la sesión de video). Estas 27 imágenes van como variantes de apoyo en el mismo conjunto y Meta reparte la entrega entre todas.
 - Campaña A, Navidad: N1 a N5. Remarketing: N1, N4 y N5.
-- Prueba B: conjunto Perros (P1 y P2) y conjunto Elefantes (E1 y E2), mismo presupuesto diario, mismo público y mismas ubicaciones. A las 72 horas gana el de menor costo por conversación; el otro se apaga.
+- Prueba B: conjunto Perros (P1 y P2) y conjunto Elefantes (E1 y E2), mismo presupuesto diario, mismo público y mismas ubicaciones. A las 72 horas gana el conjunto (video más imágenes) de menor costo por conversación; el otro se apaga.
 - Cada anuncio sube sus tres formatos con personalización por ubicación.
 
 ## Supuestos que se confirman en el comité

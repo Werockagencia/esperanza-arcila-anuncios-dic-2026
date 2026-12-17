@@ -45,7 +45,7 @@ function solo(c, f, t) {
     lamina(c.fotos[0], 96, 166, 408) +
     el('h', `${c.h[0]}<em>${c.h[1]}</em>`, { left: 556, width: 444, top: 186, 'font-size': 64 }) +
     el('nm', P[k].n, { left: 556, top: 462 }) + el('price', pr, { left: 552, top: 512 }) +
-    el('del', P[k].med + '<br>Pintado a mano', { left: 556, top: 616, opacity: .8 }) +
+    el('del', P[k].med + (P[k].fem ? '<br>Pintada a mano' : '<br>Pintado a mano'), { left: 556, top: 616, opacity: .8 }) +
     el('del', 'Pinto a pedido<br>Entrega el 23 y 24<br>Cupos limitados', { left: 96, top: 812 }) +
     pill({ right: 96, top: 848 });
   return fondo(t, true) + brand(280, t) + mid('kick', ZONA, 362) + titular(c.h, 408, 94) +
