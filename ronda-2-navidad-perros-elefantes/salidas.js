@@ -68,8 +68,18 @@ ${c.titulos.map((t, i) => `${i + 1}. (${t.length}) ${t}`).join('\n')}
 - Un anuncio por concepto con sus tres imágenes: 4:5 para feed, 1:1 para columna y Marketplace, 9:16 para historias y reels (personalización de recurso por ubicación). No subir una sola imagen y dejar que Meta la recorte.
 - Campaña A, Navidad (objetivo conversaciones de WhatsApp, Cajicá, Chía y Bogotá): N1 a N5. Remarketing: N1, N4 y N5.
 - Prueba B: conjunto Perros (P1 y P2) y conjunto Elefantes (E1 y E2), mismo presupuesto diario, mismo público, mismas ubicaciones. Se decide a las 72 horas por costo por conversación iniciada; el ganador se lleva el presupuesto.
-- Solo se encienden los anuncios de las piezas que Esperanza tenga pintadas y listas. Si una pieza sale con fecha de enero, se cambia la línea de entrega en \`datos.js\` y se corre \`node generar.js\`.
-- En el destino de WhatsApp, el mensaje de bienvenida debe traer precio, foto y una pregunta ("¿te lo aparto?").
+- Las piezas se pintan a pedido y no dependen de inventario. Cuando se llena el cupo de Navidad, los anuncios siguen y la entrega de los pedidos nuevos pasa a enero; se dice en el chat antes de cobrar. Si hay que cambiar la línea de entrega, se edita \`ENTREGA\` en \`datos.js\` y se corre \`node generar.js\`.
+- En el destino de WhatsApp, el mensaje de bienvenida debe traer precio, foto y una pregunta ("¿te aparto el cupo?").
+
+## Segmentación: solo Colombia (decisión de David en el comité, 17 de diciembre, 3:55 p. m.)
+- Vale para los cuatro conjuntos: Navidad, Perros, Elefantes y remarketing. El remarketing también, porque esos públicos personalizados incluyen gente de afuera.
+- Ubicación: solo la zona de entrega. Cajicá y Chía con un pin y radio, y Bogotá con un pin y radio que cubra la ciudad. Antes de publicar se mira el mapa: ningún círculo se sale de la Sabana.
+- Tipo de ubicación: David pidió "Personas que viven en esta ubicación" y no "viven o estuvieron recientemente". Meta quitó esa opción en 2023 y hoy solo deja "viven o estuvieron recientemente". Si aparece en el menú, se escoge; si no, el cierre lo hacen la zona pequeña, el idioma y la revisión del +57.
+- Si aparece "Llegar a más personas con probabilidad de responder" o una casilla de ampliar la ubicación, se deja apagada.
+- Perros contra elefantes: el mismo público en los dos conjuntos. Se arma el conjunto Perros, se duplica y en la copia solo se cambian los anuncios.
+- Idioma: español.
+- Advantage+ audience: la ubicación y el idioma van en "Controles del público", que son límites fijos que Meta no amplía. Edad máxima, sexo e intereses son solo sugerencias: Meta puede salir de ellas, pero nunca de la zona. Si se quiere que mujeres de 45 a 64 también sea fijo, se apaga Advantage+ audience y se usan las opciones del público original.
+- WhatsApp y formulario: antes de cotizar o cobrar, revisar que el número que escribe empiece por +57. Si no, se responde con amabilidad que la entrega es solo en Cajicá, Chía y Bogotá. Esos números no se copian a notas, Asana ni hojas compartidas.
 `);
   return out.join('\n');
 }

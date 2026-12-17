@@ -35,6 +35,20 @@ Precios consultados en vivo en la tienda el 17 de diciembre.
 - Prueba B: conjunto Perros (P1 y P2) y conjunto Elefantes (E1 y E2), mismo presupuesto diario, mismo público y mismas ubicaciones. A las 72 horas gana el conjunto (video más imágenes) de menor costo por conversación; el otro se apaga.
 - Cada anuncio sube sus tres formatos con personalización por ubicación.
 
+## Segmentación: solo Colombia
+
+Decisión de David en el comité del 17 de diciembre, 3:55 p. m.: cerrar el público para que no entren personas que no sean de Colombia. Aplica a Navidad, Perros, Elefantes y remarketing.
+
+- **Ubicación:** solo la zona de entrega. Cajicá y Chía con un pin y radio, y Bogotá con un pin y radio que cubra la ciudad. Se revisa el mapa antes de publicar.
+- **Tipo de ubicación:** se pidió "Personas que viven en esta ubicación". Meta quitó esa opción en 2023 y hoy solo ofrece "viven o estuvieron recientemente". Si aparece, se escoge; si no, cierran la zona pequeña, el idioma y el +57.
+- **Sin ampliar la ubicación:** "Llegar a más personas con probabilidad de responder", si aparece, va apagado.
+- **Prueba pareja:** el mismo público en los conjuntos Perros y Elefantes (se duplica el conjunto y solo cambian los anuncios).
+- **Idioma:** español.
+- **Advantage+ audience:** ubicación e idioma van en "Controles del público", que son límites fijos; edad máxima, sexo e intereses son sugerencias. Meta amplía, pero nunca fuera de la zona.
+- **WhatsApp y formulario:** antes de cotizar o cobrar se revisa que el número empiece por +57. Si no, se explica con amabilidad que la entrega es solo en Cajicá, Chía y Bogotá.
+
+El detalle completo está en `comite-17-dic/ESTRATEGIA-SEMANA-NAVIDAD.md` (repo del comité).
+
 ## Supuestos que se confirman en el comité
 
 - Esperanza pinta a pedido: las piezas de la pauta (Árbol, Media Luna, perros y elefantes) las escogió David y no dependen de inventario. La línea de las piezas dice «Pinto a pedido · entrega el 23 y 24 · cupos limitados» (en 1:1, en tres renglones). El cupo de Navidad es lo que Esperanza alcance a pintar antes del 24; pasado el cupo, la entrega es en enero y se dice en el chat antes de cobrar. Si hay que cambiar la línea, se edita `ENTREGA` en `datos.js` y se corre `node generar.js`.
