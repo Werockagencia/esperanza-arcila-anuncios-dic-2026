@@ -2,6 +2,8 @@
 
 Borrador de We Rock (Diseño, Copy y Director de arte) para el OK de David y de Esperanza. Nada de esto está publicado ni pautado.
 
+> **Actualización del 17 de diciembre.** Las libretas llegan el 23 a las 3 p. m., así que la pauta de esta semana pasa a las figuras de Navidad y a una prueba de perros contra elefantes. Esas piezas están en [`ronda-2-navidad-perros-elefantes/`](ronda-2-navidad-perros-elefantes/) (27 PNG, copy y vista previa). La libreta queda solo como combo con el Árbol.
+
 ## Qué hay
 
 | Ruta | Qué es |

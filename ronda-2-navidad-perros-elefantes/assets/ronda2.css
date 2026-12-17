@@ -1,0 +1,38 @@
+/* Esperanza Arcila · ronda 2 de anuncios · Navidad con figuras y prueba perros contra elefantes
+   Nivel editorial: fondo con luz (no plano), filete dorado, composición centrada, titular en dos voces
+   (recta y cursiva), lámina 3:4 completa con aro dorado y destello. Fraunces + Manrope, las letras de la tienda.
+   Ninguna letra por debajo de 36 px a 1080 de ancho. Nada encima de las fotos. */
+@font-face{font-family:Fraunces;src:url(../../assets/fonts/Fraunces.ttf) format('truetype');font-weight:100 900;font-style:normal}
+@font-face{font-family:Fraunces;src:url(../../assets/fonts/Fraunces-Italic.ttf) format('truetype');font-weight:100 900;font-style:italic}
+@font-face{font-family:Manrope;src:url(../../assets/fonts/Manrope.ttf) format('truetype');font-weight:200 800}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#000}
+body{overflow:hidden}
+.ad{position:relative;width:1080px;overflow:hidden;color:var(--fg);font-family:Manrope,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.f45{height:1350px}.f11{height:1080px}.f916{height:1920px}
+.ad>*{position:absolute}
+.grain{inset:0;z-index:0;opacity:.07;mix-blend-mode:soft-light;background-image:radial-gradient(rgba(255,255,255,.9) 1px,transparent 1.2px),radial-gradient(rgba(0,0,0,.8) 1px,transparent 1.2px);background-size:7px 7px,11px 11px;background-position:0 0,3px 5px}
+.frame{inset:28px;border:2px solid var(--acc);opacity:.75;z-index:2;pointer-events:none}
+.brand{display:flex;align-items:center;justify-content:center;gap:14px;font:600 38px/1 Fraunces,serif;font-variation-settings:"SOFT" 100,"WONK" 1;letter-spacing:-.01em;z-index:10;white-space:nowrap}
+.brand img{width:60px;height:60px;display:block}
+.kick{font:700 36px/1 Manrope,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--acc);z-index:10;white-space:nowrap}
+.h{font-family:Fraunces,serif;font-weight:560;font-variation-settings:"SOFT" 100,"WONK" 1;letter-spacing:-.02em;line-height:1.02;z-index:10;text-wrap:balance}
+.h em{display:block;font-style:italic;font-weight:440;color:var(--it,var(--acc))}
+.c{text-align:center}
+.card{z-index:6;border-radius:14px;overflow:hidden;background:#e6e3df;box-shadow:0 2px 4px rgba(20,8,6,.18),0 34px 60px -26px rgba(20,8,6,.6)}
+.card img{width:100%;height:100%;object-fit:contain;display:block}
+.card.blanca{background:#fff}
+.halo{z-index:5;border:2px solid var(--acc);border-radius:26px;opacity:.85}
+.spark{z-index:7;color:var(--acc)}
+.spark svg{display:block;width:100%;height:100%}
+.nm{font:600 38px/1.1 Fraunces,serif;font-variation-settings:"SOFT" 100,"WONK" 1;z-index:10;white-space:nowrap}
+.pr{font:800 38px/1 Manrope,sans-serif;color:var(--price);z-index:10;white-space:nowrap}
+.del{font:600 36px/1.25 Manrope,sans-serif;z-index:10;opacity:.95}
+.price{font:700 96px/.8 Fraunces,serif;font-variation-settings:"SOFT" 50,"WONK" 0;letter-spacing:-.03em;color:var(--price);white-space:nowrap;z-index:10}
+.price small{font:600 36px/1 Manrope,sans-serif;letter-spacing:0;margin-left:14px;color:var(--fg);opacity:.9}
+.strike{font:600 36px/1 Manrope,sans-serif;white-space:nowrap;opacity:.9;z-index:10}
+.strike s{text-decoration-thickness:3px}
+.nota{font:italic 500 40px/1.1 Fraunces,serif;color:var(--acc);z-index:10;white-space:nowrap}
+.pill{display:inline-flex;align-items:center;gap:16px;font:800 40px/1 Manrope,sans-serif;padding:24px 38px 24px 32px;border-radius:999px;white-space:nowrap;z-index:12;background:var(--pill);color:var(--pillFg);box-shadow:0 14px 30px -14px rgba(0,0,0,.45)}
+.pill svg{width:46px;height:46px;display:block;flex:none}
+.rule{height:2px;background:var(--acc);opacity:.6;z-index:3}
