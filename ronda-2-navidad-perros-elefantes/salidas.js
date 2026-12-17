@@ -67,13 +67,16 @@ ${c.titulos.map((t, i) => `${i + 1}. (${t.length}) ${t}`).join('\n')}
   out.push(`## Notas para quien monte los anuncios
 - Video primero: en cada conjunto (Navidad, Perros, Elefantes) el anuncio principal es el video de Esperanza pintando (4:5 y 9:16, lo prepara la sesión de video). Estas imágenes van como variantes de apoyo en el mismo conjunto y Meta reparte la entrega entre todas. La prueba se mide por conjunto, no por anuncio.
 - Un anuncio por concepto con sus tres imágenes: 4:5 para feed, 1:1 para columna y Marketplace, 9:16 para historias y reels (personalización de recurso por ubicación). No subir una sola imagen y dejar que Meta la recorte.
-- Campaña A, Navidad (objetivo conversaciones de WhatsApp, Cajicá, Chía y Bogotá): N1 a N7. Remarketing: N1, N4, N6 y N7.
+- Lanzamiento: esta noche, jueves 17 de diciembre, con el OK de Esperanza. Presupuesto aprobado en el comité: $150.000 en 7 días (unos $21.400 al día), del jueves 17 al miércoles 23.
+- División propuesta por día: Navidad $10.000, perros $4.000, elefantes $4.000 y remarketing $3.400, del jueves 17 al martes 22. Navidad se apaga la noche del martes 22 porque las piezas dicen «pedidos hasta el martes 22». El miércoles 23 van $21.400 solo al ganador de la prueba, con la línea «entrega en enero», o se cierra todo el 22 (decide Esperanza).
+- Campaña A, Navidad con Papá Noel (objetivo conversaciones de WhatsApp, Cajicá, Chía y Bogotá): N1 a N7. Remarketing: N1, N4, N6 y N7.
 - N5 dice "Quedan pocos cupos para el 24": se enciende solo cuando el cupo de Navidad de verdad esté por llenarse, y se apaga cuando se llene.
-- Prueba B: conjunto Perros (P1 y P2) y conjunto Elefantes (E1 y E2), mismo presupuesto diario, mismo público, mismas ubicaciones. Se decide a las 72 horas por costo por conversación iniciada; el ganador se lleva el presupuesto.
+- Prueba B: conjunto Perros (P1 y P2) y conjunto Elefantes (E1 y E2), mismo presupuesto diario, mismo público, mismas ubicaciones. Se decide a las 72 horas, el domingo 20 en la noche, por costo por conversación iniciada; el ganador se lleva el presupuesto de la prueba.
 - Las piezas se pintan a pedido y no dependen de inventario. Cuando se llena el cupo de Navidad, los anuncios siguen y la entrega de los pedidos nuevos pasa a enero; se dice en el chat antes de cobrar. Si hay que cambiar la línea de entrega, se edita \`ENTREGA\` en \`datos.js\` y se corre \`node generar.js\`.
 - En el destino de WhatsApp, el mensaje de bienvenida debe traer precio, foto y una pregunta ("¿te aparto el cupo?").
 
 ## Segmentación: solo Colombia (decisión de David en el comité, 17 de diciembre, 3:55 p. m.)
+- La razón: ya llegó una consulta desde Ecuador, y la entrega en mano es solo en Cajicá, Chía y Bogotá.
 - Vale para los cuatro conjuntos: Navidad, Perros, Elefantes y remarketing. El remarketing también, porque esos públicos personalizados incluyen gente de afuera.
 - Ubicación: solo la zona de entrega. Cajicá y Chía con un pin y radio, y Bogotá con un pin y radio que cubra la ciudad. Antes de publicar se mira el mapa: ningún círculo se sale de la Sabana.
 - Tipo de ubicación: David pidió "Personas que viven en esta ubicación" y no "viven o estuvieron recientemente". Meta quitó esa opción en 2023 y hoy solo deja "viven o estuvieron recientemente". Si aparece en el menú, se escoge; si no, el cierre lo hacen la zona pequeña, el idioma y la revisión del +57.
@@ -170,7 +173,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #3E7CC0;outline-offset:2p
 <div class="top">
  <div class="brand"><img src="../assets/brand/logo-mark.png" alt="">Esperanza Arcila</div>
  <h1>Ronda 2: Navidad con figuras y prueba perros contra elefantes</h1>
- <p class="lead">${CONCEPTOS.length} conceptos en tres formatos para Meta Ads (${total} imágenes PNG a tamaño real), con el copy de cada anuncio al lado. Pauta propuesta del 18 al 24 de diciembre de 2026: Campaña A de Navidad (Árbol y Media Luna) y Prueba B, perros contra elefantes. Es un borrador de We Rock para el OK de David y de Esperanza: nada se publica, se pauta ni se envía desde aquí.</p>
+ <p class="lead">${CONCEPTOS.length} conceptos en tres formatos para Meta Ads (${total} imágenes PNG a tamaño real), con el copy de cada anuncio al lado. Pauta del jueves 17 al miércoles 23 de diciembre de 2026, $150.000 en 7 días: Campaña A de Navidad (Árbol, Media Luna y Papá Noel) y Prueba B, perros contra elefantes, que se decide el domingo 20 en la noche. Es un borrador de We Rock para el OK de David y de Esperanza: nada se publica, se pauta ni se envía desde aquí.</p>
  <div class="meta"><span>Árbol y Media Luna $127.500</span><span>Perros $190.000 · Elefantes desde $147.500</span><span>Entrega en mano 23 y 24: Cajicá, Chía y Bogotá</span><span>Llamada a la acción: ${esc(CTA)}</span><span class="warn">Por confirmar: qué piezas están pintadas y la fecha límite de pedido</span></div>
 </div>
 <nav class="idx" aria-label="Conceptos">${CONCEPTOS.map(c => `<a href="#${c.id}">${c.id.split('-')[0].toUpperCase()} · ${esc(c.titulo)}</a>`).join('')}</nav>

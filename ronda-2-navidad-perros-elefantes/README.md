@@ -35,14 +35,16 @@ Precios consultados en vivo en la tienda el 17 de diciembre (Papá Noel, que en 
 ## Cómo se monta en Meta
 
 - Objetivo: conversaciones de WhatsApp. Cajicá, Chía y Bogotá.
+- Lanzamiento: esta noche, jueves 17 de diciembre, con el OK de Esperanza. Presupuesto aprobado en el comité: $150.000 en 7 días (unos $21.400 al día), del jueves 17 al miércoles 23.
+- División propuesta por día: Navidad $10.000, perros $4.000, elefantes $4.000 y remarketing $3.400, del jueves 17 al martes 22. Navidad se apaga la noche del martes 22 porque las piezas dicen «pedidos hasta el martes 22». El miércoles 23 van $21.400 solo al ganador de la prueba, con la línea «entrega en enero», o se cierra todo el 22 (decide Esperanza).
 - Video primero: en cada conjunto el anuncio principal es un video de Esperanza pintando (4:5 y 9:16, lo prepara la sesión de video). Estas imágenes van como variantes de apoyo en el mismo conjunto y Meta reparte la entrega entre todas.
 - Campaña A, Navidad: N1 a N7. Remarketing: N1, N4, N6 y N7. N5 («Quedan pocos cupos») solo se enciende cuando el cupo de Navidad de verdad esté por llenarse.
-- Prueba B: conjunto Perros (P1 y P2) y conjunto Elefantes (E1 y E2), mismo presupuesto diario, mismo público y mismas ubicaciones. A las 72 horas gana el conjunto (video más imágenes) de menor costo por conversación; el otro se apaga.
+- Prueba B: conjunto Perros (P1 y P2) y conjunto Elefantes (E1 y E2), mismo presupuesto diario, mismo público y mismas ubicaciones. A las 72 horas, el domingo 20 en la noche, gana el conjunto (video más imágenes) de menor costo por conversación; el otro se apaga.
 - Cada anuncio sube sus tres formatos con personalización por ubicación.
 
 ## Segmentación: solo Colombia
 
-Decisión de David en el comité del 17 de diciembre, 3:55 p. m.: cerrar el público para que no entren personas que no sean de Colombia. Aplica a Navidad, Perros, Elefantes y remarketing.
+Decisión de David en el comité del 17 de diciembre, 3:55 p. m.: cerrar el público para que no entren personas que no sean de Colombia. La razón: ya llegó una consulta desde Ecuador. Aplica a Navidad, Perros, Elefantes y remarketing.
 
 - **Ubicación:** solo la zona de entrega. Cajicá y Chía con un pin y radio, y Bogotá con un pin y radio que cubra la ciudad. Se revisa el mapa antes de publicar.
 - **Tipo de ubicación:** se pidió "Personas que viven en esta ubicación". Meta quitó esa opción en 2023 y hoy solo ofrece "viven o estuvieron recientemente". Si aparece, se escoge; si no, cierran la zona pequeña, el idioma y el +57.
@@ -57,7 +59,7 @@ El detalle completo está en `comite-17-dic/ESTRATEGIA-SEMANA-NAVIDAD.md` (repo 
 ## Supuestos que se confirman en el comité
 
 - Esperanza pinta a pedido: las piezas de la pauta (Árbol, Media Luna, perros y elefantes) las escogió David y no dependen de inventario. En perros y elefantes la línea dice «Pinto a pedido · entrega el 23 y 24 · cupos limitados» (en 1:1, en tres renglones); en Navidad v2 van el sello y la cinta. El cupo de Navidad es lo que Esperanza alcance a pintar antes del 24; pasado el cupo, la entrega es en enero y se dice en el chat antes de cobrar. Si hay que cambiar la línea, se edita `ENTREGA` en `datos.js` y se corre `node generar.js`.
-- La libreta solo aparece en el combo N3, con la nota «La libreta llega el 23 por la tarde». Si la logística falla, N3 no se enciende.
+- Libretas: llegan el 23 y ya hay 3 encargadas (comité). La libreta solo aparece en el combo N3, con la nota «La libreta llega el 23 por la tarde». Si la logística falla, N3 no se enciende.
 - Fecha límite de pedido: martes 22 de diciembre en las piezas de Navidad (indicación de Dirección del 17 dic, 4 p. m.). Si el comité la cambia, se edita `FECHA_PEDIDOS` en `datos.js` y se corre `node generar.js n`. Perros y elefantes no la muestran.
 - Sin libretas personalizadas, sin emojis, sin voz clonada, sin datos de clientes.
 
