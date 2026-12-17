@@ -4,7 +4,7 @@ const { CONCEPTOS, FORMATOS, FECHA, VERSION } = require('./datos');
 
 const NOTAS = {
   'n1:4x5': 'Árbol en lámina 3:4 completa con halo dorado; precio grande y botón a la misma altura.',
-  'n1:1x1': 'Lámina a la izquierda, titular, medidas y "Pintado a mano" a la derecha sin apretar.',
+  'n1:1x1': 'Lámina a la izquierda, titular, medidas y "Pintado a mano" a la derecha; "Pinto a pedido, entrega, cupos" en tres renglones sin chocar con el botón.',
   'n1:9x16': 'Texto dentro de la zona segura; precio y botón antes de la franja inferior.',
   'n2:4x5': 'Dos vistas del mismo Árbol, rótulos De frente y De lado; precio único.',
   'n2:1x1': 'Titular en una línea; las dos láminas del mismo tamaño.',

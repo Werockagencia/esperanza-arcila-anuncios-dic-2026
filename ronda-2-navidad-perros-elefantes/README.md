@@ -36,9 +36,9 @@ Precios consultados en vivo en la tienda el 17 de diciembre.
 
 ## Supuestos que se confirman en el comité
 
-- La línea «Entrega en mano el 23 y 24 de diciembre» vale solo para piezas ya pintadas y listas. Si una figura sale con fecha de enero, se cambia `ENTREGA` en `datos.js` y se regenera.
+- Esperanza pinta a pedido: las piezas de la pauta (Árbol, Media Luna, perros y elefantes) las escogió David y no dependen de inventario. La línea de las piezas dice «Pinto a pedido · entrega el 23 y 24 · cupos limitados» (en 1:1, en tres renglones). El cupo de Navidad es lo que Esperanza alcance a pintar antes del 24; pasado el cupo, la entrega es en enero y se dice en el chat antes de cobrar. Si hay que cambiar la línea, se edita `ENTREGA` en `datos.js` y se corre `node generar.js`.
 - La libreta solo aparece en el combo N3, con la nota «La libreta llega el 23 por la tarde». Si la logística falla, N3 no se enciende.
-- Fecha límite de pedido: propuesta martes 22 a las 6 p. m. No aparece en las piezas hasta que Esperanza la confirme.
+- Fecha límite de pedido: sale de los días que tarda cada figura y del cupo, que se definen en el comité. No aparece en las piezas.
 - Sin libretas personalizadas, sin emojis, sin voz clonada, sin datos de clientes.
 
 ## Cómo se regenera
@@ -51,7 +51,7 @@ node generar.js      # genera html/, png/, qa.json, copy.md e index.html
 node generar.js n1   # solo un concepto
 ```
 
-## Control de Director de arte (17 dic)
+## Control de Director de arte (17 dic, revisado otra vez a las 2:30 p. m. tras el cambio a venta a pedido)
 
 Control automático en las 27: letra mínima 36 px, texto a 60 px o más de los bordes, en 9:16 el texto entre y 250 y 1670, láminas de producto exactamente 3:4 sin recorte ni fundido, sin choques entre bloques. Resultado: 0 errores, 0 avisos.
 
