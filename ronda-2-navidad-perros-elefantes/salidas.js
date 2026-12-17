@@ -2,7 +2,7 @@
 const fs = require('fs'), path = require('path');
 const { CONCEPTOS, FORMATOS, CTA, FECHA, VERSION } = require('./datos');
 const ROOT = __dirname;
-const nombre = (c, f) => `esperanza_ad-r2-${c.id}-${c.slug}_${FECHA}_${VERSION}_${f.id}`;
+const nombre = (c, f) => `esperanza_ad-r2-${c.id}-${c.slug}_${FECHA}_${c.v2 ? 'v2' : VERSION}_${f.id}`;
 const arte = fs.existsSync(path.join(ROOT, 'qa-arte.js')) ? require('./qa-arte') : {};
 
 // reglas de Copy: límites de Meta y reglas de la casa
@@ -38,10 +38,11 @@ function copyMd() {
 Pauta propuesta del 18 al 24 de diciembre de 2026 (ver \`comite-17-dic/ESTRATEGIA-SEMANA-NAVIDAD.md\`). Borrador de Copy para el OK de David y de Esperanza: nada se publica ni se pauta desde aquí.
 
 - Voz: Esperanza en primera persona, tuteando a sus clientas. Sin emojis, sin URL (el enlace va en el botón del anuncio y en el perfil), sin nombres de personas.
-- Fecha de entrega honesta desde la primera línea de cada texto: entrega en mano el 23 y 24 de diciembre en Cajicá, Chía y Bogotá. Fuera de la Sabana no se promete nada antes de Navidad. Vale solo para piezas que ya estén pintadas (se confirma en el comité).
+- Fecha de entrega honesta desde la primera línea de cada texto: entrega en mano el 23 y 24 de diciembre en Cajicá, Chía y Bogotá. Fuera de la Sabana no se promete nada antes de Navidad. Esperanza pinta a pedido, con cupo de Navidad; pedidos hasta el martes 22 de diciembre (si el comité cambia la fecha, se cambia \`FECHA_PEDIDOS\` en \`datos.js\` y se corre \`node generar.js n\`).
 - Límites de Meta revisados por \`generar.js\`: texto principal 1 hasta ${LIM.principal1} caracteres, títulos hasta ${LIM.titulo}, descripción hasta ${LIM.descripcion}. Entre paréntesis, los caracteres de cada texto.
 - Llamada a la acción de todos los anuncios: **${CTA}**.
-- Precios de la tienda en vivo, consultados el 17 dic: Árbol $127.500, Media Luna $127.500, Perro Sentado $190.000, Galgo $190.000, Elefante $150.000, Elefante Multicolor $147.500. Combo Árbol más libreta, $155.000 (por separado $172.500).
+- Precios de la tienda en vivo, consultados el 17 dic: Árbol $127.500, Media Luna $127.500, Papá Noel (en la tienda, Santa Claus) $150.000, Perro Sentado $190.000, Galgo $190.000, Elefante $150.000, Elefante Multicolor $147.500. Combo Árbol más libreta, $155.000 (por separado $172.500). El trío N7 muestra el precio de cada pieza: no hay precio de trío.
+- Navidad v2 (N1 a N7, archivos \`_v2_\`): rediseño pedido por David en el comité del 17 dic, 4 p. m. Cada concepto trae 2 o 3 ganchos para la imagen; el primero es el que va en las piezas.
 `);
   for (const c of CONCEPTOS) {
     out.push(`## ${c.id.toUpperCase()} · ${c.titulo}
@@ -49,7 +50,7 @@ Pauta propuesta del 18 al 24 de diciembre de 2026 (ver \`comite-17-dic/ESTRATEGI
 ${c.idea}
 
 Piezas: ${FORMATOS.map(f => `\`png/${nombre(c, f)}.png\``).join(', ')}
-
+${c.ganchos ? `\n**Ganchos para la imagen** (el 1 va en las piezas)\n${c.ganchos.map((g, i) => `${i + 1}. ${g}`).join('\n')}\n` : ''}
 **Textos principales**
 ${c.principales.map((p, i) => `${i + 1}. (${p.length}) ${p.replace(/\n/g, '\n   ')}`).join('\n\n')}
 
@@ -66,7 +67,8 @@ ${c.titulos.map((t, i) => `${i + 1}. (${t.length}) ${t}`).join('\n')}
   out.push(`## Notas para quien monte los anuncios
 - Video primero: en cada conjunto (Navidad, Perros, Elefantes) el anuncio principal es el video de Esperanza pintando (4:5 y 9:16, lo prepara la sesión de video). Estas imágenes van como variantes de apoyo en el mismo conjunto y Meta reparte la entrega entre todas. La prueba se mide por conjunto, no por anuncio.
 - Un anuncio por concepto con sus tres imágenes: 4:5 para feed, 1:1 para columna y Marketplace, 9:16 para historias y reels (personalización de recurso por ubicación). No subir una sola imagen y dejar que Meta la recorte.
-- Campaña A, Navidad (objetivo conversaciones de WhatsApp, Cajicá, Chía y Bogotá): N1 a N5. Remarketing: N1, N4 y N5.
+- Campaña A, Navidad (objetivo conversaciones de WhatsApp, Cajicá, Chía y Bogotá): N1 a N7. Remarketing: N1, N4, N6 y N7.
+- N5 dice "Quedan pocos cupos para el 24": se enciende solo cuando el cupo de Navidad de verdad esté por llenarse, y se apaga cuando se llene.
 - Prueba B: conjunto Perros (P1 y P2) y conjunto Elefantes (E1 y E2), mismo presupuesto diario, mismo público, mismas ubicaciones. Se decide a las 72 horas por costo por conversación iniciada; el ganador se lleva el presupuesto.
 - Las piezas se pintan a pedido y no dependen de inventario. Cuando se llena el cupo de Navidad, los anuncios siguen y la entrega de los pedidos nuevos pasa a enero; se dice en el chat antes de cobrar. Si hay que cambiar la línea de entrega, se edita \`ENTREGA\` en \`datos.js\` y se corre \`node generar.js\`.
 - En el destino de WhatsApp, el mensaje de bienvenida debe traer precio, foto y una pregunta ("¿te aparto el cupo?").

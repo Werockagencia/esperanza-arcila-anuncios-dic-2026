@@ -1,0 +1,3 @@
+Respaldo de los anuncios de Navidad N1 a N5 (versión v1, la de catálogo) antes del rediseño pedido por David el 17 dic, 4:00 p. m.
+Para volver: copiar estos archivos a la carpeta de la ronda 2 y correr node generar.js.
+Al generar la v2, los PNG y HTML v1 de N1 a N5 que estaban en png/ y html/ se movieron a movidos/ (git mv).

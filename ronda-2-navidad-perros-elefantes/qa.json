@@ -1,94 +1,4 @@
 {
- "esperanza_ad-r2-n1-arbol-regalo_2026-12-18_v1_9x16": {
-  "minFont": 36,
-  "errores": [],
-  "avisos": [],
-  "kb": 1438
- },
- "esperanza_ad-r2-n1-arbol-regalo_2026-12-18_v1_4x5": {
-  "minFont": 36,
-  "errores": [],
-  "avisos": [],
-  "kb": 1058
- },
- "esperanza_ad-r2-n1-arbol-regalo_2026-12-18_v1_1x1": {
-  "minFont": 36,
-  "errores": [],
-  "avisos": [],
-  "kb": 864
- },
- "esperanza_ad-r2-n2-arbol-rama-por-rama_2026-12-18_v1_4x5": {
-  "minFont": 36,
-  "errores": [],
-  "avisos": [],
-  "kb": 1058
- },
- "esperanza_ad-r2-n3-arbol-y-libreta_2026-12-18_v1_1x1": {
-  "minFont": 36,
-  "errores": [],
-  "avisos": [],
-  "kb": 916
- },
- "esperanza_ad-r2-n2-arbol-rama-por-rama_2026-12-18_v1_1x1": {
-  "minFont": 36,
-  "errores": [],
-  "avisos": [],
-  "kb": 874
- },
- "esperanza_ad-r2-n3-arbol-y-libreta_2026-12-18_v1_4x5": {
-  "minFont": 36,
-  "errores": [],
-  "avisos": [],
-  "kb": 1143
- },
- "esperanza_ad-r2-n2-arbol-rama-por-rama_2026-12-18_v1_9x16": {
-  "minFont": 36,
-  "errores": [],
-  "avisos": [],
-  "kb": 1449
- },
- "esperanza_ad-r2-n4-media-luna_2026-12-18_v1_1x1": {
-  "minFont": 36,
-  "errores": [],
-  "avisos": [],
-  "kb": 804
- },
- "esperanza_ad-r2-n3-arbol-y-libreta_2026-12-18_v1_9x16": {
-  "minFont": 36,
-  "errores": [],
-  "avisos": [],
-  "kb": 1539
- },
- "esperanza_ad-r2-n4-media-luna_2026-12-18_v1_4x5": {
-  "minFont": 36,
-  "errores": [],
-  "avisos": [],
-  "kb": 990
- },
- "esperanza_ad-r2-n4-media-luna_2026-12-18_v1_9x16": {
-  "minFont": 36,
-  "errores": [],
-  "avisos": [],
-  "kb": 1350
- },
- "esperanza_ad-r2-n5-arbol-y-media-luna_2026-12-18_v1_1x1": {
-  "minFont": 36,
-  "errores": [],
-  "avisos": [],
-  "kb": 836
- },
- "esperanza_ad-r2-n5-arbol-y-media-luna_2026-12-18_v1_9x16": {
-  "minFont": 36,
-  "errores": [],
-  "avisos": [],
-  "kb": 1393
- },
- "esperanza_ad-r2-n5-arbol-y-media-luna_2026-12-18_v1_4x5": {
-  "minFont": 36,
-  "errores": [],
-  "avisos": [],
-  "kb": 1019
- },
  "esperanza_ad-r2-p1-perro-sentado_2026-12-18_v1_9x16": {
   "minFont": 36,
   "errores": [],
@@ -160,5 +70,131 @@
   "errores": [],
   "avisos": [],
   "kb": 1209
+ },
+ "esperanza_ad-r2-n2-arbol-rama-por-rama_2026-12-18_v2_4x5": {
+  "minFont": 36,
+  "errores": [],
+  "avisos": [],
+  "kb": 1554
+ },
+ "esperanza_ad-r2-n1-arbol-regalo_2026-12-18_v2_4x5": {
+  "minFont": 36,
+  "errores": [],
+  "avisos": [],
+  "kb": 1543
+ },
+ "esperanza_ad-r2-n1-arbol-regalo_2026-12-18_v2_1x1": {
+  "minFont": 36,
+  "errores": [],
+  "avisos": [],
+  "kb": 1249
+ },
+ "esperanza_ad-r2-n1-arbol-regalo_2026-12-18_v2_9x16": {
+  "minFont": 36,
+  "errores": [],
+  "avisos": [],
+  "kb": 2175
+ },
+ "esperanza_ad-r2-n2-arbol-rama-por-rama_2026-12-18_v2_9x16": {
+  "minFont": 36,
+  "errores": [],
+  "avisos": [],
+  "kb": 2152
+ },
+ "esperanza_ad-r2-n2-arbol-rama-por-rama_2026-12-18_v2_1x1": {
+  "minFont": 36,
+  "errores": [],
+  "avisos": [],
+  "kb": 1250
+ },
+ "esperanza_ad-r2-n3-arbol-y-libreta_2026-12-18_v2_4x5": {
+  "minFont": 36,
+  "errores": [],
+  "avisos": [],
+  "kb": 1642
+ },
+ "esperanza_ad-r2-n3-arbol-y-libreta_2026-12-18_v2_1x1": {
+  "minFont": 36,
+  "errores": [],
+  "avisos": [],
+  "kb": 1289
+ },
+ "esperanza_ad-r2-n4-media-luna_2026-12-18_v2_1x1": {
+  "minFont": 36,
+  "errores": [],
+  "avisos": [],
+  "kb": 1128
+ },
+ "esperanza_ad-r2-n3-arbol-y-libreta_2026-12-18_v2_9x16": {
+  "minFont": 36,
+  "errores": [],
+  "avisos": [],
+  "kb": 2266
+ },
+ "esperanza_ad-r2-n4-media-luna_2026-12-18_v2_4x5": {
+  "minFont": 36,
+  "errores": [],
+  "avisos": [],
+  "kb": 1415
+ },
+ "esperanza_ad-r2-n4-media-luna_2026-12-18_v2_9x16": {
+  "minFont": 36,
+  "errores": [],
+  "avisos": [],
+  "kb": 1974
+ },
+ "esperanza_ad-r2-n5-arbol-y-media-luna_2026-12-18_v2_4x5": {
+  "minFont": 36,
+  "errores": [],
+  "avisos": [],
+  "kb": 1560
+ },
+ "esperanza_ad-r2-n5-arbol-y-media-luna_2026-12-18_v2_9x16": {
+  "minFont": 36,
+  "errores": [],
+  "avisos": [],
+  "kb": 2171
+ },
+ "esperanza_ad-r2-n5-arbol-y-media-luna_2026-12-18_v2_1x1": {
+  "minFont": 36,
+  "errores": [],
+  "avisos": [],
+  "kb": 1241
+ },
+ "esperanza_ad-r2-n6-papa-noel_2026-12-18_v2_4x5": {
+  "minFont": 36,
+  "errores": [],
+  "avisos": [],
+  "kb": 1563
+ },
+ "esperanza_ad-r2-n6-papa-noel_2026-12-18_v2_1x1": {
+  "minFont": 36,
+  "errores": [],
+  "avisos": [],
+  "kb": 1244
+ },
+ "esperanza_ad-r2-n6-papa-noel_2026-12-18_v2_9x16": {
+  "minFont": 36,
+  "errores": [],
+  "avisos": [],
+  "kb": 2165
+ },
+ "esperanza_ad-r2-n7-trio-navidad_2026-12-18_v2_4x5": {
+  "minFont": 36,
+  "errores": [],
+  "avisos": [],
+  "kb": 1535
+ },
+ "esperanza_ad-r2-n7-trio-navidad_2026-12-18_v2_1x1": {
+  "minFont": 36,
+  "errores": [],
+  "avisos": [],
+  "kb": 1202
+ },
+ "esperanza_ad-r2-n7-trio-navidad_2026-12-18_v2_9x16": {
+  "minFont": 36,
+  "errores": [],
+  "avisos": [],
+  "kb": 2064
  }
 }

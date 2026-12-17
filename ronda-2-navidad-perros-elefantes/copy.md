@@ -3,150 +3,242 @@
 Pauta propuesta del 18 al 24 de diciembre de 2026 (ver `comite-17-dic/ESTRATEGIA-SEMANA-NAVIDAD.md`). Borrador de Copy para el OK de David y de Esperanza: nada se publica ni se pauta desde aquí.
 
 - Voz: Esperanza en primera persona, tuteando a sus clientas. Sin emojis, sin URL (el enlace va en el botón del anuncio y en el perfil), sin nombres de personas.
-- Fecha de entrega honesta desde la primera línea de cada texto: entrega en mano el 23 y 24 de diciembre en Cajicá, Chía y Bogotá. Fuera de la Sabana no se promete nada antes de Navidad. Vale solo para piezas que ya estén pintadas (se confirma en el comité).
+- Fecha de entrega honesta desde la primera línea de cada texto: entrega en mano el 23 y 24 de diciembre en Cajicá, Chía y Bogotá. Fuera de la Sabana no se promete nada antes de Navidad. Esperanza pinta a pedido, con cupo de Navidad; pedidos hasta el martes 22 de diciembre (si el comité cambia la fecha, se cambia `FECHA_PEDIDOS` en `datos.js` y se corre `node generar.js n`).
 - Límites de Meta revisados por `generar.js`: texto principal 1 hasta 125 caracteres, títulos hasta 40, descripción hasta 30. Entre paréntesis, los caracteres de cada texto.
 - Llamada a la acción de todos los anuncios: **Enviar mensaje de WhatsApp**.
-- Precios de la tienda en vivo, consultados el 17 dic: Árbol $127.500, Media Luna $127.500, Perro Sentado $190.000, Galgo $190.000, Elefante $150.000, Elefante Multicolor $147.500. Combo Árbol más libreta, $155.000 (por separado $172.500).
+- Precios de la tienda en vivo, consultados el 17 dic: Árbol $127.500, Media Luna $127.500, Papá Noel (en la tienda, Santa Claus) $150.000, Perro Sentado $190.000, Galgo $190.000, Elefante $150.000, Elefante Multicolor $147.500. Combo Árbol más libreta, $155.000 (por separado $172.500). El trío N7 muestra el precio de cada pieza: no hay precio de trío.
+- Navidad v2 (N1 a N7, archivos `_v2_`): rediseño pedido por David en el comité del 17 dic, 4 p. m. Cada concepto trae 2 o 3 ganchos para la imagen; el primero es el que va en las piezas.
 
-## N1 · Árbol: un regalo pintado a mano
+## N1 · Árbol: el regalo que nadie más va a tener
 
-El Árbol solo, grande y con su precio. Pieza principal de la Campaña A.
+Ángulo: exclusividad. El Árbol grande, recortado, con una lupa sobre el trazo para que se vea que es a mano.
 
-Piezas: `png/esperanza_ad-r2-n1-arbol-regalo_2026-12-18_v1_4x5.png`, `png/esperanza_ad-r2-n1-arbol-regalo_2026-12-18_v1_1x1.png`, `png/esperanza_ad-r2-n1-arbol-regalo_2026-12-18_v1_9x16.png`
+Piezas: `png/esperanza_ad-r2-n1-arbol-regalo_2026-12-18_v2_4x5.png`, `png/esperanza_ad-r2-n1-arbol-regalo_2026-12-18_v2_1x1.png`, `png/esperanza_ad-r2-n1-arbol-regalo_2026-12-18_v2_9x16.png`
+
+**Ganchos para la imagen** (el 1 va en las piezas)
+1. El regalo que nadie más va a tener.
+2. Un Árbol que solo existe una vez.
+3. Ninguno me queda igual a otro.
 
 **Textos principales**
-1. (124) Pinto a pedido, cupos limitados: entrega el 23 y 24 en Cajicá, Chía y Bogotá. Mi Árbol de Navidad, pintado a mano: $127.500.
+1. (116) Pedidos hasta el martes 22, entrega en mano el 23 y 24. Un Árbol pintado por mí, que nadie más va a tener: $127.500.
 
-2. (288) Lo pinto a pedido y lo entrego en mano el 23 y 24 de diciembre en Cajicá, Chía y Bogotá, mientras haya cupo.
+2. (353) Lo pinto a pedido y lo entrego en mano el 23 y 24 de diciembre en Cajicá, Chía y Bogotá. Recibo pedidos hasta el martes 22, mientras haya cupo.
    
-   Pinto cada Árbol de Navidad a mano, rama por rama, sobre madera. Mide 17,5 × 12 cm y trae su base para la mesa o la repisa. $127.500.
+   Cada Árbol lo pinto a mano, rama por rama, así que el tuyo no va a ser igual a ningún otro. Mide 17,5 × 12 cm, trae su base y va con certificado firmado. $127.500.
    
    Escríbeme por WhatsApp y te aparto el cupo.
 
-3. (203) Para el 24 todavía hay cupo: lo pinto a pedido y lo entrego en mano el 23 y 24 en Cajicá, Chía y Bogotá. Un regalo que no se consigue en cualquier parte, porque lo pinto yo. $127.500. ¿Te aparto el cupo?
+3. (141) Entrega el 23 y 24 en Cajicá, Chía y Bogotá. Este año regala algo que no se consigue en ningún almacén: un Árbol que pinto para ti. $127.500.
 
 **Títulos**
-1. (30) Árbol pintado a mano, $127.500
-2. (24) Un regalo pintado a mano
-3. (28) A pedido, entrega el 23 y 24
+1. (34) El regalo que nadie más va a tener
+2. (30) Árbol pintado a mano, $127.500
+3. (26) Pedidos hasta el martes 22
 
-**Descripción** (21): Cajicá, Chía y Bogotá
+**Descripción** (18): Entrega el 23 y 24
 
 **Llamada a la acción:** Enviar mensaje de WhatsApp
 
-**Texto que va en la imagen (4:5):** Esperanza Arcila · Cajicá · Chía · Bogotá · Un regalo · pintado a mano. · Pinto a pedido · entrega el 23 y 24 · cupos limitados · Árbol de Navidad · $127.500 · Escríbeme
+**Texto que va en la imagen (4:5):** Esperanza Arcila · hecho una sola vez · El regalo que · nadie más va a tener. · pedidos · hasta el · martes 22 · cada rama, a pincel · Árbol de Navidad · $127.500 · 17,5 × 12 cm · Escríbeme · por WhatsApp · Entrega en mano el 23 y 24 · en Cajicá, Chía y Bogotá
 
-## N2 · Árbol: lo pinto rama por rama
+## N2 · Árbol: pintado para ti, no en una fábrica
 
-Frente y perfil del mismo Árbol: se ve el trabajo a mano y el filo dorado.
+Ángulo: hecho a mano. El primer plano del trazo (ramas rojas y verdes) es el protagonista, con el Árbol completo al lado.
 
-Piezas: `png/esperanza_ad-r2-n2-arbol-rama-por-rama_2026-12-18_v1_4x5.png`, `png/esperanza_ad-r2-n2-arbol-rama-por-rama_2026-12-18_v1_1x1.png`, `png/esperanza_ad-r2-n2-arbol-rama-por-rama_2026-12-18_v1_9x16.png`
+Piezas: `png/esperanza_ad-r2-n2-arbol-rama-por-rama_2026-12-18_v2_4x5.png`, `png/esperanza_ad-r2-n2-arbol-rama-por-rama_2026-12-18_v2_1x1.png`, `png/esperanza_ad-r2-n2-arbol-rama-por-rama_2026-12-18_v2_9x16.png`
+
+**Ganchos para la imagen** (el 1 va en las piezas)
+1. Pintado para ti, no en una fábrica.
+2. Mira de cerca: cada rama es a pincel.
+3. Rama por rama, a mano.
 
 **Textos principales**
-1. (115) Pinto a pedido, cupos limitados: entrega el 23 y 24. Lo pinto rama por rama, con acrílicos y filo dorado: $127.500.
+1. (123) Pedidos hasta el martes 22, entrega el 23 y 24. Mira de cerca: cada rama la pinto a mano, no sale de una fábrica. $127.500.
 
-2. (310) Lo pinto a pedido y, mientras haya cupo, lo entrego en mano el 23 y 24 de diciembre en Cajicá, Chía y Bogotá.
+2. (345) Lo pinto a pedido y lo entrego en mano el 23 y 24 de diciembre en Cajicá, Chía y Bogotá, mientras haya cupo. Recibo pedidos hasta el martes 22.
    
-   Cada rama, cada copo y el filo dorado los pinto a mano sobre madera. Por eso ningún árbol me queda igual a otro.
+   Acércate a la foto: cada rama roja y verde, cada copo y el filo dorado los pinto con pincel sobre madera. Por eso no hay dos iguales.
    
-   Árbol de Navidad, 17,5 × 12 cm, $127.500. Escríbeme por WhatsApp y te aparto el cupo.
+   Árbol de Navidad, 17,5 × 12 cm, $127.500. Escríbeme por WhatsApp.
 
-3. (162) Pinto a pedido, cupos limitados: entrega el 23 y 24 en Cajicá, Chía y Bogotá. Si buscas un regalo con alma, este árbol lo pinto pincelada por pincelada. $127.500.
+3. (137) Entrega el 23 y 24 en Cajicá, Chía y Bogotá. Si buscas un regalo con alma, este Árbol lo pinto pincelada por pincelada para ti. $127.500.
 
 **Títulos**
-1. (22) Lo pinto rama por rama
-2. (26) Árbol de Navidad, $127.500
-3. (27) Hecho a mano por la artista
+1. (34) Pintado para ti, no en una fábrica
+2. (19) Cada rama, a pincel
+3. (26) Árbol de Navidad, $127.500
 
-**Descripción** (26): A pedido · cupos limitados
+**Descripción** (26): Pedidos hasta el martes 22
 
 **Llamada a la acción:** Enviar mensaje de WhatsApp
 
-**Texto que va en la imagen (4:5):** Esperanza Arcila · Cajicá · Chía · Bogotá · Lo pinto · rama por rama. · De frente · De lado · Pinto a pedido · entrega el 23 y 24 · cupos limitados · $127.500 · Escríbeme
+**Texto que va en la imagen (4:5):** Esperanza Arcila · mira de cerca · Pintado para ti, · no en una fábrica. · pedidos · hasta el · martes 22 · Árbol de Navidad · $127.500 · Escríbeme · por WhatsApp · Entrega en mano el 23 y 24 · en Cajicá, Chía y Bogotá
 
-## N3 · Combo Navidad: el Árbol y su libreta
+## N3 · Combo: esta Navidad, regala algo que dure
 
-La libreta solo como complemento: combo con el 10 % menos y la llegada real de la libreta dicha en la imagen.
+Ángulo: un regalo que dura. El Árbol y su libreta; la llegada real de la libreta se dice en la imagen.
 
-Piezas: `png/esperanza_ad-r2-n3-arbol-y-libreta_2026-12-18_v1_4x5.png`, `png/esperanza_ad-r2-n3-arbol-y-libreta_2026-12-18_v1_1x1.png`, `png/esperanza_ad-r2-n3-arbol-y-libreta_2026-12-18_v1_9x16.png`
+Piezas: `png/esperanza_ad-r2-n3-arbol-y-libreta_2026-12-18_v2_4x5.png`, `png/esperanza_ad-r2-n3-arbol-y-libreta_2026-12-18_v2_1x1.png`, `png/esperanza_ad-r2-n3-arbol-y-libreta_2026-12-18_v2_9x16.png`
+
+**Ganchos para la imagen** (el 1 va en las piezas)
+1. Esta Navidad, regala algo que dure.
+2. Un Árbol para la casa y una libreta para el año.
+3. El Árbol y su libreta, juntos.
 
 **Textos principales**
-1. (117) El Árbol lo pinto a pedido para el 23 y 24; la libreta llega el 23 por la tarde. Juntos, $155.000 en vez de $172.500.
+1. (122) Entrega el 23 y 24: el Árbol lo pinto a pedido y la libreta llega el 23 por la tarde. Juntos, $155.000 en vez de $172.500.
 
-2. (366) El Árbol en madera lo pinto a pedido y lo entrego en mano el 23 y 24 de diciembre, mientras haya cupo, en Cajicá, Chía y Bogotá. La libreta llega el 23 por la tarde.
+2. (402) El Árbol en madera lo pinto a pedido y lo entrego en mano el 23 y 24 de diciembre en Cajicá, Chía y Bogotá, mientras haya cupo. La libreta llega el 23 por la tarde. Pedidos hasta el martes 22.
    
-   Cada libreta tiene su figura hermana. Esta es la de Navidad: el Árbol pintado a mano ($127.500) y la libreta con mi pintura en la portada ($45.000). Juntos, $155.000.
+   Un regalo que dura: el Árbol para la casa, Navidad tras Navidad, y la libreta con mi pintura en la portada para escribir todo el año. Por separado, $172.500. Juntos, $155.000.
    
    Escríbeme y te aparto el combo.
 
-3. (151) Pinto a pedido, cupos limitados: entrega el 23 y 24 en Cajicá, Chía y Bogotá. El Árbol pintado a mano y su libreta, juntos con el 10 % menos: $155.000.
+3. (128) Entrega el 23 y 24 en Cajicá, Chía y Bogotá. El Árbol pintado a mano y su libreta, juntos: $155.000. Pedidos hasta el martes 22.
 
 **Títulos**
-1. (25) Árbol y libreta, $155.000
-2. (25) Juntos, con el 10 % menos
+1. (34) Esta Navidad, regala algo que dure
+2. (25) Árbol y libreta, $155.000
 3. (19) El combo de Navidad
 
 **Descripción** (22): Por separado, $172.500
 
 **Llamada a la acción:** Enviar mensaje de WhatsApp
 
-**Texto que va en la imagen (4:5):** Esperanza Arcila · Cajicá · Chía · Bogotá · El Árbol y · su libreta. · Árbol de Navidad · $127.500 · Libreta Árbol · $45.000 · La libreta llega el 23 por la tarde · Por separado · $172.500 · $155.000 · Escríbeme
+**Texto que va en la imagen (4:5):** Esperanza Arcila · regalo doble · Esta Navidad, · regala algo que dure. · pedidos · hasta el · martes 22 · Árbol + libreta · $155.000 · $172.500 · por separado · la libreta llega el 23 por la tarde · Escríbeme · por WhatsApp · Entrega en mano el 23 y 24 · en Cajicá, Chía y Bogotá
 
-## N4 · Media Luna: noches de diciembre
+## N4 · Media Luna: para mamá, que ya lo tiene todo
 
-La Media Luna sola, grande y con su precio.
+Ángulo: el regalo para mamá. La Media Luna grande sobre el azul de diciembre, con el sello en su curva.
 
-Piezas: `png/esperanza_ad-r2-n4-media-luna_2026-12-18_v1_4x5.png`, `png/esperanza_ad-r2-n4-media-luna_2026-12-18_v1_1x1.png`, `png/esperanza_ad-r2-n4-media-luna_2026-12-18_v1_9x16.png`
+Piezas: `png/esperanza_ad-r2-n4-media-luna_2026-12-18_v2_4x5.png`, `png/esperanza_ad-r2-n4-media-luna_2026-12-18_v2_1x1.png`, `png/esperanza_ad-r2-n4-media-luna_2026-12-18_v2_9x16.png`
+
+**Ganchos para la imagen** (el 1 va en las piezas)
+1. Para mamá, que ya lo tiene todo.
+2. Para la que siempre dice que no quiere nada.
+3. Noches de diciembre, pintadas a mano.
 
 **Textos principales**
-1. (111) Pinto a pedido, cupos limitados: entrega el 23 y 24 en Cajicá, Chía y Bogotá. Mi Media Luna Navideña: $127.500.
+1. (122) Pedidos hasta el martes 22, entrega en mano el 23 y 24. Para mamá, que ya lo tiene todo: mi Media Luna Navideña, $127.500.
 
-2. (315) La pinto a pedido y la entrego en mano el 23 y 24 de diciembre en Cajicá, Chía y Bogotá, mientras haya cupo.
+2. (356) La pinto a pedido y la entrego en mano el 23 y 24 de diciembre en Cajicá, Chía y Bogotá, mientras haya cupo. Pedidos hasta el martes 22.
    
-   Las noches de diciembre tienen algo especial y quise pintarlas: una media luna con ramas, copos y filo dorado, a mano sobre madera. Mide 16 × 14,5 cm. $127.500.
+   Para la mamá que ya lo tiene todo y siempre dice que no quiere nada: una media luna con ramas, copos y filo dorado, pintada a mano sobre madera. Mide 16 × 14,5 cm. $127.500.
    
    Escríbeme por WhatsApp y te aparto el cupo.
 
-3. (193) La pinto a pedido y, mientras haya cupo, la entrego en mano el 23 y 24 en Cajicá, Chía y Bogotá. Un regalo para quien ama la Navidad tranquila, pintado por mí pincelada por pincelada. $127.500.
+3. (132) Entrega el 23 y 24 en Cajicá, Chía y Bogotá. Un regalo para mamá que no se repite, pintado por mí pincelada por pincelada. $127.500.
 
 **Títulos**
-1. (29) Media Luna Navideña, $127.500
-2. (27) Noches de diciembre, a mano
-3. (28) A pedido, entrega el 23 y 24
+1. (31) Para mamá, que ya lo tiene todo
+2. (29) Media Luna Navideña, $127.500
+3. (26) Pedidos hasta el martes 22
 
-**Descripción** (21): Cajicá, Chía y Bogotá
+**Descripción** (18): Entrega el 23 y 24
 
 **Llamada a la acción:** Enviar mensaje de WhatsApp
 
-**Texto que va en la imagen (4:5):** Esperanza Arcila · Cajicá · Chía · Bogotá · Noches de diciembre, · pintadas a mano. · Pinto a pedido · entrega el 23 y 24 · cupos limitados · Media Luna Navideña · $127.500 · Escríbeme
+**Texto que va en la imagen (4:5):** Esperanza Arcila · noches de diciembre · Para mamá, · que ya lo tiene todo. · pedidos · hasta el · martes 22 · Media Luna Navideña · $127.500 · 16 × 14,5 cm · Escríbeme · por WhatsApp · Entrega en mano el 23 y 24 · en Cajicá, Chía y Bogotá
 
-## N5 · La Navidad en dos piezas
+## N5 · Árbol y Media Luna: quedan pocos cupos para el 24
 
-Árbol y Media Luna juntos, mismo precio: para quien todavía no elige.
+Ángulo: urgencia real. Las dos piezas juntas, cada una con su precio. Solo se enciende mientras el cupo de Navidad de verdad esté por llenarse.
 
-Piezas: `png/esperanza_ad-r2-n5-arbol-y-media-luna_2026-12-18_v1_4x5.png`, `png/esperanza_ad-r2-n5-arbol-y-media-luna_2026-12-18_v1_1x1.png`, `png/esperanza_ad-r2-n5-arbol-y-media-luna_2026-12-18_v1_9x16.png`
+Piezas: `png/esperanza_ad-r2-n5-arbol-y-media-luna_2026-12-18_v2_4x5.png`, `png/esperanza_ad-r2-n5-arbol-y-media-luna_2026-12-18_v2_1x1.png`, `png/esperanza_ad-r2-n5-arbol-y-media-luna_2026-12-18_v2_9x16.png`
+
+**Ganchos para la imagen** (el 1 va en las piezas)
+1. Quedan pocos cupos para el 24.
+2. La Navidad en dos piezas.
+3. Árbol o Media Luna: ¿cuál te pinto?
 
 **Textos principales**
-1. (119) Pinto a pedido, cupos limitados: entrega el 23 y 24. Árbol de Navidad y Media Luna, pintados a mano: $127.500 cada uno.
+1. (123) Pedidos hasta el martes 22, entrega el 23 y 24. Quedan pocos cupos: Árbol o Media Luna, pintados a mano, $127.500 cada uno.
 
-2. (317) Los pinto a pedido y los entrego en mano el 23 y 24 de diciembre en Cajicá, Chía y Bogotá, mientras haya cupo.
+2. (317) Pinto a pedido y entrego en mano el 23 y 24 de diciembre en Cajicá, Chía y Bogotá. Solo alcanzo a pintar unas cuantas antes de Navidad, y recibo pedidos hasta el martes 22.
    
-   Este año pinté dos piezas de Navidad: el Árbol y la Media Luna. Las dos a mano, con las mismas ramas rojas y verdes, para que se vean bien juntas o cada una en su lugar.
+   El Árbol y la Media Luna llevan las mismas ramas rojas y verdes: se ven bien juntos o cada uno en su lugar. $127.500 cada uno.
    
-   $127.500 cada una. ¿Cuál te pinto?
+   ¿Cuál te pinto?
 
-3. (180) Pinto a pedido y, mientras haya cupo, entrego en mano el 23 y 24 en Cajicá, Chía y Bogotá. Para la mesa de Nochebuena o para regalar: dos piezas pintadas por mí, $127.500 cada una.
+3. (128) Entrega el 23 y 24 en Cajicá, Chía y Bogotá, y quedan pocos cupos. Para la mesa de Nochebuena o para regalar: $127.500 cada uno.
 
 **Títulos**
-1. (24) La Navidad en dos piezas
-2. (17) $127.500 cada una
-3. (30) Pintadas a mano por la artista
+1. (29) Quedan pocos cupos para el 24
+2. (28) Árbol o Media Luna, $127.500
+3. (15) ¿Cuál te pinto?
 
-**Descripción** (26): A pedido · cupos limitados
+**Descripción** (26): Pedidos hasta el martes 22
 
 **Llamada a la acción:** Enviar mensaje de WhatsApp
 
-**Texto que va en la imagen (4:5):** Esperanza Arcila · Cajicá · Chía · Bogotá · La Navidad · en dos piezas. · Árbol de Navidad · $127.500 · Media Luna · $127.500 · Pinto a pedido · entrega el 23 y 24 · cupos limitados · Escríbeme
+**Texto que va en la imagen (4:5):** Esperanza Arcila · cupos limitados · Quedan pocos cupos · para el 24. · Árbol o Media Luna · $127.500 · cada uno · Escríbeme · por WhatsApp · pedidos · hasta el · martes 22 · Entrega en mano el 23 y 24 · en Cajicá, Chía y Bogotá
+
+## N6 · Papá Noel: este año llega pintado a mano
+
+Ángulo: confianza. Papá Noel grande, la foto de Esperanza pintando y el sello de obra original con certificado firmado.
+
+Piezas: `png/esperanza_ad-r2-n6-papa-noel_2026-12-18_v2_4x5.png`, `png/esperanza_ad-r2-n6-papa-noel_2026-12-18_v2_1x1.png`, `png/esperanza_ad-r2-n6-papa-noel_2026-12-18_v2_9x16.png`
+
+**Ganchos para la imagen** (el 1 va en las piezas)
+1. Este año, Papá Noel llega pintado a mano.
+2. Un Papá Noel que nadie más va a tener.
+3. Lo pinto yo, con mi pincel y para ti.
+
+**Textos principales**
+1. (114) Pedidos hasta el martes 22, entrega en mano el 23 y 24. Este año, Papá Noel llega pintado a mano por mí: $150.000.
+
+2. (369) Lo pinto a pedido y lo entrego en mano el 23 y 24 de diciembre en Cajicá, Chía y Bogotá, mientras haya cupo. Pedidos hasta el martes 22.
+   
+   Mi Papá Noel lleva las mismas ramas rojas y verdes del Árbol y la Media Luna, pintadas a mano sobre madera. Es una obra original y va con certificado firmado. Mide 15,5 × 9 cm. $150.000.
+   
+   Escríbeme por WhatsApp y te aparto el cupo.
+
+3. (133) Entrega el 23 y 24 en Cajicá, Chía y Bogotá. Un Papá Noel que no sale de una fábrica: lo pinto yo, con certificado firmado. $150.000.
+
+**Títulos**
+1. (24) Papá Noel pintado a mano
+2. (19) Papá Noel, $150.000
+3. (34) Obra original, certificado firmado
+
+**Descripción** (18): Entrega el 23 y 24
+
+**Llamada a la acción:** Enviar mensaje de WhatsApp
+
+**Texto que va en la imagen (4:5):** Esperanza Arcila · obra original · Este año, Papá Noel · llega pintado a mano. · Obra original · certificado firmado · por Esperanza · Papá Noel · $150.000 · Escríbeme · por WhatsApp · Entrega en mano el 23 y 24 · en Cajicá, Chía y Bogotá
+
+## N7 · Trío: la Navidad completa, pintada a mano
+
+Ángulo: la colección. Las tres piezas juntas con su precio de la tienda, sin precio de combo inventado.
+
+Piezas: `png/esperanza_ad-r2-n7-trio-navidad_2026-12-18_v2_4x5.png`, `png/esperanza_ad-r2-n7-trio-navidad_2026-12-18_v2_1x1.png`, `png/esperanza_ad-r2-n7-trio-navidad_2026-12-18_v2_9x16.png`
+
+**Ganchos para la imagen** (el 1 va en las piezas)
+1. La Navidad completa, pintada a mano.
+2. Tres piezas, una sola artista.
+3. Árbol, Media Luna y Papá Noel.
+
+**Textos principales**
+1. (122) Pedidos hasta el martes 22, entrega el 23 y 24. Árbol, Media Luna y Papá Noel: la Navidad completa, pintada a mano por mí.
+
+2. (377) Las pinto a pedido y las entrego en mano el 23 y 24 de diciembre en Cajicá, Chía y Bogotá, mientras haya cupo. Pedidos hasta el martes 22.
+   
+   Tres piezas con las mismas ramas rojas y verdes, para la mesa de Nochebuena o para repartir entre la familia: Árbol de Navidad $127.500, Media Luna $127.500 y Papá Noel $150.000.
+   
+   Escríbeme por WhatsApp: puedes pedir una, dos o las tres.
+
+3. (128) Entrega el 23 y 24 en Cajicá, Chía y Bogotá. Tres piezas, una sola artista: Árbol y Media Luna a $127.500, Papá Noel a $150.000.
+
+**Títulos**
+1. (35) La Navidad completa, pintada a mano
+2. (29) Árbol, Media Luna y Papá Noel
+3. (29) Tres piezas, una sola artista
+
+**Descripción** (26): Pedidos hasta el martes 22
+
+**Llamada a la acción:** Enviar mensaje de WhatsApp
+
+**Texto que va en la imagen (4:5):** Esperanza Arcila · Árbol, Media Luna y Papá Noel · La Navidad completa, · pintada a mano. · Árbol de Navidad · $127.500 · Media Luna · $127.500 · Papá Noel · $150.000 · Escríbeme · por WhatsApp · pedidos · hasta el · martes 22 · Entrega en mano el 23 y 24 · en Cajicá, Chía y Bogotá
 
 ## P1 · Perros: para quien ama a su perro
 
@@ -263,7 +355,8 @@ Piezas: `png/esperanza_ad-r2-e2-elige-tu-elefante_2026-12-18_v1_4x5.png`, `png/e
 ## Notas para quien monte los anuncios
 - Video primero: en cada conjunto (Navidad, Perros, Elefantes) el anuncio principal es el video de Esperanza pintando (4:5 y 9:16, lo prepara la sesión de video). Estas imágenes van como variantes de apoyo en el mismo conjunto y Meta reparte la entrega entre todas. La prueba se mide por conjunto, no por anuncio.
 - Un anuncio por concepto con sus tres imágenes: 4:5 para feed, 1:1 para columna y Marketplace, 9:16 para historias y reels (personalización de recurso por ubicación). No subir una sola imagen y dejar que Meta la recorte.
-- Campaña A, Navidad (objetivo conversaciones de WhatsApp, Cajicá, Chía y Bogotá): N1 a N5. Remarketing: N1, N4 y N5.
+- Campaña A, Navidad (objetivo conversaciones de WhatsApp, Cajicá, Chía y Bogotá): N1 a N7. Remarketing: N1, N4, N6 y N7.
+- N5 dice "Quedan pocos cupos para el 24": se enciende solo cuando el cupo de Navidad de verdad esté por llenarse, y se apaga cuando se llene.
 - Prueba B: conjunto Perros (P1 y P2) y conjunto Elefantes (E1 y E2), mismo presupuesto diario, mismo público, mismas ubicaciones. Se decide a las 72 horas por costo por conversación iniciada; el ganador se lleva el presupuesto.
 - Las piezas se pintan a pedido y no dependen de inventario. Cuando se llena el cupo de Navidad, los anuncios siguen y la entrega de los pedidos nuevos pasa a enero; se dice en el chat antes de cobrar. Si hay que cambiar la línea de entrega, se edita `ENTREGA` en `datos.js` y se corre `node generar.js`.
 - En el destino de WhatsApp, el mensaje de bienvenida debe traer precio, foto y una pregunta ("¿te aparto el cupo?").

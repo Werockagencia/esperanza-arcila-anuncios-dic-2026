@@ -8,6 +8,7 @@ const fs = require('fs'), path = require('path'), os = require('os');
 const { execFile } = require('child_process');
 const { FECHA, VERSION, CONCEPTOS, FORMATOS, CTA } = require('./datos');
 const { pieza } = require('./piezas');
+const { piezaNavidad } = require('./navidad');
 
 const ROOT = __dirname;
 const CHROME = ['C:/Program Files/Google/Chrome/Application/chrome.exe', 'C:/Program Files (x86)/Google/Chrome/Application/chrome.exe',
@@ -16,13 +17,13 @@ const args = process.argv.slice(2);
 const sinPng = args.includes('--sin-png');
 const filtro = args.filter(a => !a.startsWith('--'));
 
-const nombre = (c, f) => `esperanza_ad-r2-${c.id}-${c.slug}_${FECHA}_${VERSION}_${f.id}`;
+const nombre = (c, f) => `esperanza_ad-r2-${c.id}-${c.slug}_${FECHA}_${c.v2 ? 'v2' : VERSION}_${f.id}`;
 
 // medición dentro de la página: tamaño mínimo de letra, márgenes, texto sobre foto, choques de texto, láminas 3:4
 const QA_JS = `
 document.fonts.ready.then(()=>{setTimeout(()=>{
  const ad=document.querySelector('.ad'),A=ad.getBoundingClientRect(),W=A.width,H=A.height,story=ad.classList.contains('f916');
- const out={minFont:999,errores:[],avisos:[]};
+ const out={minFont:999,errores:[],avisos:[]};const zb=ad.dataset.zona==='reels'?1250:1670;
  const cards=[...ad.querySelectorAll('[data-qa=card]')].map(c=>{const r=c.getBoundingClientRect(),img=c.querySelector('img');
    const ratio=img.naturalWidth/img.naturalHeight;
    if(Math.abs(r.height-r.width*4/3)>1.5)out.errores.push('lámina no es 3:4: '+img.getAttribute('src'));
@@ -41,7 +42,7 @@ document.fonts.ready.then(()=>{setTimeout(()=>{
    blocks.push(b);
    if(b.l<60||b.r>W-60)out.errores.push('texto a menos de 60 px del borde: "'+b.txt+'" ('+Math.round(b.l)+' a '+Math.round(b.r)+')');
    if(!story&&(b.t<24||b.b>H-24))out.errores.push('texto pegado al borde vertical: "'+b.txt+'"');
-   if(story&&(b.t<250||b.b>1670))out.errores.push('texto fuera de la zona segura 9:16: "'+b.txt+'" ('+Math.round(b.t)+' a '+Math.round(b.b)+')');
+   if(story&&(b.t<250||b.b>zb))out.errores.push('texto fuera de la zona segura 9:16: "'+b.txt+'" ('+Math.round(b.t)+' a '+Math.round(b.b)+')');
    for(const c of cards){const x=Math.min(b.r,c.r.right)-Math.max(b.l,c.r.left),y=Math.min(b.b,c.r.bottom)-Math.max(b.t,c.r.top);
     if(x>2&&y>2)out.errores.push('texto encima de una foto: "'+b.txt+'"')}}}
  for(let i=0;i<blocks.length;i++)for(let j=i+1;j<blocks.length;j++){const a=blocks[i],b=blocks[j];if(a.el===b.el)continue;
@@ -54,12 +55,14 @@ document.fonts.ready.then(()=>{setTimeout(()=>{
 },150)});`;
 
 function html(c, f) {
-  const p = pieza(c, f.cls);
+  const p = c.v2 ? piezaNavidad(c, f) : pieza(c, f.cls);
+  const extra = c.v2 ? '\n<link rel="stylesheet" href="../assets/navidad.css">' : '';
+  const zona = c.v2 && f.cls === 'f916' ? ' data-zona="reels"' : '';
   return `<!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><title>${c.titulo} · ${f.id}</title>
-<link rel="stylesheet" href="../assets/ronda2.css">
+<link rel="stylesheet" href="../assets/ronda2.css">${extra}
 <style>html,body{width:${f.w}px;height:${f.h}px}</style></head>
-<body><div class="ad ${f.cls}" style="background:${p.bg};${Object.entries(p.vars).map(([k, v]) => k + ':' + v).join(';')}">${p.html}</div>
+<body><div class="ad ${f.cls}${p.cls ? ' ' + p.cls : ''}"${zona} style="background:${p.bg};${Object.entries(p.vars).map(([k, v]) => k + ':' + v).join(';')}">${p.html}</div>
 <script>${QA_JS}</script></body></html>
 `;
 }
@@ -120,5 +123,5 @@ async function main() {
   console.log(`listo: ${jobs.length} piezas${sinPng ? ' (sin PNG)' : ''}, copy.md e index.html`);
 }
 
-module.exports = { nombre };
+module.exports = { nombre, html, chrome };
 if (require.main === module) main().catch(e => { console.error(e); process.exit(1); });

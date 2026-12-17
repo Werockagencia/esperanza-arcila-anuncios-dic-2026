@@ -1,0 +1,65 @@
+/* Navidad v2 (17 dic, 4 p. m.): pieza recortada grande con sombra real, fondo de acuarela de las guardas de las libretas
+   (pintura de Esperanza) con fibra de papel y luz cálida, ganchos de regalo, sello y cinta de urgencia.
+   Mismo sistema de los carruseles orgánicos de la ronda 2: Fraunces, Manrope y Caveat. Letra mínima 36 px. */
+@font-face{font-family:Caveat;src:url(../../assets/fonts/Caveat.ttf) format('truetype');font-weight:400 700}
+.nv .L{position:absolute;inset:0;pointer-events:none}
+.nv .wash{background-size:cover;background-position:center}
+.nv .vig{background:radial-gradient(120% 80% at 50% 50%,transparent 52%,rgba(20,8,6,.42) 100%)}
+.nv .bk{position:absolute;border-radius:50%;pointer-events:none;filter:blur(var(--b,2px));mix-blend-mode:screen}
+.nv .st{position:absolute;pointer-events:none;color:#FFD36B}
+.nv .st svg{display:block;width:100%;height:100%}
+.nv .brand{justify-content:flex-start;font-size:36px}
+.nv .brand img{width:58px;height:58px}
+.nv .note{font-family:Caveat;font-weight:700;line-height:1;white-space:nowrap;z-index:10}
+.nv .hk{font-family:Fraunces,serif;font-weight:600;font-variation-settings:"SOFT" 100,"WONK" 1;letter-spacing:-.025em;line-height:.98;z-index:10;text-wrap:balance}
+.nv .hk i{font-style:italic;font-weight:480;color:var(--acc)}
+.nv .pz{z-index:6}
+.nv .pz img{position:absolute;display:block;filter:drop-shadow(0 44px 40px rgba(18,6,4,.45)) drop-shadow(0 10px 12px rgba(18,6,4,.3))}
+.nv .contact{position:absolute;border-radius:50%;background:radial-gradient(closest-side,rgba(10,3,2,.55),rgba(10,3,2,0))}
+.nv .glow{position:absolute;border-radius:50%;pointer-events:none;background:radial-gradient(closest-side,rgba(255,214,150,.32),rgba(255,214,150,.1) 55%,rgba(255,214,150,0))}
+/* lupa: el mismo recorte, de cerca */
+.nv .lupa{z-index:8;border-radius:50%;overflow:hidden;background-color:#F4EBDD;background-repeat:no-repeat;
+  box-shadow:0 0 0 10px #FBF6EE,0 0 0 13px var(--acc),0 30px 50px -12px rgba(10,3,2,.6)}
+/* sello redondo de urgencia */
+.nv .sello{z-index:11;border-radius:50%;background:var(--sello);color:var(--selloFg);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;
+  box-shadow:0 24px 40px -14px rgba(10,3,2,.6),inset 0 0 0 9px var(--sello),inset 0 0 0 12px rgba(43,29,23,.35)}
+.nv .sello .a{font:700 54px/.9 Caveat}
+.nv .sello .b{font:800 36px/1.05 Manrope;letter-spacing:.01em;margin-top:4px}
+.nv .sello .c{white-space:nowrap;font:700 54px/1 Fraunces;font-variation-settings:"SOFT" 50,"WONK" 0;letter-spacing:-.03em;margin-top:2px}
+/* cinta de entrega */
+.nv .cinta{z-index:9;background:var(--cinta);color:var(--cintaFg);padding:20px 80px 22px 96px;white-space:nowrap;
+  clip-path:polygon(0 0,100% 0,calc(100% - 34px) 50%,100% 100%,0 100%,34px 50%);box-shadow:0 18px 30px -14px rgba(10,3,2,.6)}
+.nv .cinta .a{font:700 44px/1.05 Fraunces;font-variation-settings:"SOFT" 100,"WONK" 1;letter-spacing:-.015em}
+.nv .cinta .b{font:700 36px/1.15 Manrope;margin-top:4px;opacity:.92}
+/* precio */
+.nv .pv{z-index:10;white-space:nowrap}
+.nv .pv .n{font:600 40px/1.05 Fraunces;font-variation-settings:"SOFT" 100,"WONK" 1}
+.nv .pv .p{font:700 112px/.9 Fraunces;font-variation-settings:"SOFT" 50,"WONK" 0;letter-spacing:-.035em;color:var(--price);margin-top:8px}
+.nv .pv .m{font:600 36px/1.1 Manrope;opacity:.85;margin-top:12px}
+.nv .pv.r{text-align:right}
+.nv .pv s{text-decoration-thickness:3px}
+/* lista de precios (combos y trío) */
+.nv .lp{z-index:10;display:flex;flex-direction:column;gap:12px;white-space:nowrap}
+.nv .lp div{display:flex;justify-content:space-between;align-items:baseline;gap:22px;font:600 38px/1.1 Manrope}
+.nv .lp b{font:700 52px/1 Fraunces;font-variation-settings:"SOFT" 50,"WONK" 0;letter-spacing:-.02em;color:var(--price)}
+/* llamado a la acción */
+.nv .wa{z-index:12;display:inline-flex;align-items:center;gap:16px;padding:24px 40px 24px 30px;border-radius:999px;white-space:nowrap;
+  font:800 38px/1 Manrope;background:var(--pill);color:var(--pillFg);box-shadow:0 18px 36px -14px rgba(10,3,2,.6)}
+.nv .wa svg{width:50px;height:50px;flex:none;display:block}
+/* confianza */
+.nv .conf{z-index:10;display:flex;align-items:center;gap:18px;white-space:nowrap}
+.nv .conf .ic{width:74px;height:74px;flex:none;border-radius:50%;border:3px solid var(--acc);display:flex;align-items:center;justify-content:center;color:var(--acc)}
+.nv .conf .ic svg{width:40px;height:40px}
+.nv .conf .t1{font:italic 500 40px/1.05 Fraunces;color:var(--acc)}
+.nv .conf .t2{font:600 36px/1.15 Manrope}
+/* foto de Esperanza: lámina completa con marco de papel */
+.nv .pol{z-index:7;background:#FBF6EE;padding:16px 16px 0;box-shadow:0 2px 4px rgba(10,3,2,.2),0 36px 56px -24px rgba(10,3,2,.7)}
+.nv .pol img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover}
+.nv .pol .cap{font:700 40px/1 Caveat;color:#2B1D17;text-align:center;padding:14px 0 16px;white-space:nowrap}
+.nv .wa.dos{padding:20px 40px 20px 28px;gap:18px}
+.nv .wa.dos>div>div{font:800 44px/1 Manrope}
+.nv .wa.dos small{display:block;font:700 36px/1.1 Manrope;opacity:.8;margin-top:4px}
+.nv .confL{z-index:11;background:#FBF6EE;color:#2B1D17;padding:16px 28px 18px;border-radius:16px;text-align:center;white-space:nowrap;box-shadow:0 20px 34px -14px rgba(10,3,2,.6)}
+.nv .confL .t1{font:italic 600 44px/1.05 Fraunces;font-variation-settings:"SOFT" 100,"WONK" 1;color:var(--field,#123F37)}
+.nv .confL .t2{font:700 36px/1.15 Manrope}
+.nv .cinta.sm{padding:14px 70px 16px 96px}

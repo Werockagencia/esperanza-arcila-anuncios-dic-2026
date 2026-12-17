@@ -8,6 +8,7 @@ const money = n => '$' + n.toLocaleString('es-CO').replace(/,/g, '.');
 const P = {
   arbol: { n: 'Árbol de Navidad', p: 127500, med: '17,5 × 12 cm' },
   luna: { n: 'Media Luna Navideña', corto: 'Media Luna', p: 127500, med: '16 × 14,5 cm', fem: true },
+  santa: { n: 'Papá Noel', p: 150000, med: '15,5 × 9 cm' }, // en la tienda: Santa Claus Pintado a Mano en Madera, $150.000 (consultado el 17 dic, 3:57 p. m.)
   perro: { n: 'Perro Sentado', p: 190000, med: '15,5 × 16 cm' },
   galgo: { n: 'Galgo', p: 190000, med: '16 × 20 cm' },
   elefante: { n: 'Elefante', p: 150000, med: '18 × 15 cm' },
@@ -19,6 +20,8 @@ const COMBO = { suma: P.arbol.p + P.libreta.p, precio: 155000 }; // 172.500 meno
 // Textos que van en la imagen
 const ENTREGA = 'Pinto a pedido · entrega el 23 y 24 · cupos limitados';
 const ZONA = 'Cajicá · Chía · Bogotá';
+// Fecha límite de pedidos para la entrega en mano (Dirección, 17 dic, 4 p. m.). Si el comité la cambia, se cambia aquí y se corre node generar.js n.
+const FECHA_PEDIDOS = { dia: 'martes 22', fecha: 'de diciembre', corta: 'el martes 22' };
 
 // temas: vino y verde para Navidad; crema igual para perros y elefantes (la prueba solo cambia el animal)
 const T = {
@@ -28,65 +31,97 @@ const T = {
 };
 
 const CONCEPTOS = [
+  // ---------- Campaña A · Navidad v2 (rediseño del 17 dic, 4 p. m.): ganchos de regalo, uno por concepto ----------
   {
-    id: 'n1', slug: 'arbol-regalo', grupo: 'Campaña A · Navidad · Árbol', titulo: 'Árbol: un regalo pintado a mano', tema: 'vino',
-    idea: 'El Árbol solo, grande y con su precio. Pieza principal de la Campaña A.',
-    tipo: 'solo', h: ['Un regalo', 'pintado a mano.'], fotos: ['arbol-a'], piezas: ['arbol'],
+    id: 'n1', slug: 'arbol-regalo', grupo: 'Campaña A · Navidad · Árbol', titulo: 'Árbol: el regalo que nadie más va a tener',
+    v2: true, mundo: 'vino', nota: 'hecho una sola vez', hook: 'El regalo que <i>nadie más va a tener.</i>',
+    idea: 'Ángulo: exclusividad. El Árbol grande, recortado, con una lupa sobre el trazo para que se vea que es a mano.',
+    ganchos: ['El regalo que nadie más va a tener.', 'Un Árbol que solo existe una vez.', 'Ninguno me queda igual a otro.'],
     principales: [
-      'Pinto a pedido, cupos limitados: entrega el 23 y 24 en Cajicá, Chía y Bogotá. Mi Árbol de Navidad, pintado a mano: $127.500.',
-      'Lo pinto a pedido y lo entrego en mano el 23 y 24 de diciembre en Cajicá, Chía y Bogotá, mientras haya cupo.\n\nPinto cada Árbol de Navidad a mano, rama por rama, sobre madera. Mide 17,5 × 12 cm y trae su base para la mesa o la repisa. $127.500.\n\nEscríbeme por WhatsApp y te aparto el cupo.',
-      'Para el 24 todavía hay cupo: lo pinto a pedido y lo entrego en mano el 23 y 24 en Cajicá, Chía y Bogotá. Un regalo que no se consigue en cualquier parte, porque lo pinto yo. $127.500. ¿Te aparto el cupo?',
+      'Pedidos hasta el martes 22, entrega en mano el 23 y 24. Un Árbol pintado por mí, que nadie más va a tener: $127.500.',
+      'Lo pinto a pedido y lo entrego en mano el 23 y 24 de diciembre en Cajicá, Chía y Bogotá. Recibo pedidos hasta el martes 22, mientras haya cupo.\n\nCada Árbol lo pinto a mano, rama por rama, así que el tuyo no va a ser igual a ningún otro. Mide 17,5 × 12 cm, trae su base y va con certificado firmado. $127.500.\n\nEscríbeme por WhatsApp y te aparto el cupo.',
+      'Entrega el 23 y 24 en Cajicá, Chía y Bogotá. Este año regala algo que no se consigue en ningún almacén: un Árbol que pinto para ti. $127.500.',
     ],
-    titulos: ['Árbol pintado a mano, $127.500', 'Un regalo pintado a mano', 'A pedido, entrega el 23 y 24'],
-    descripcion: 'Cajicá, Chía y Bogotá',
+    titulos: ['El regalo que nadie más va a tener', 'Árbol pintado a mano, $127.500', 'Pedidos hasta el martes 22'],
+    descripcion: 'Entrega el 23 y 24',
   },
   {
-    id: 'n2', slug: 'arbol-rama-por-rama', grupo: 'Campaña A · Navidad · Árbol', titulo: 'Árbol: lo pinto rama por rama', tema: 'vino',
-    idea: 'Frente y perfil del mismo Árbol: se ve el trabajo a mano y el filo dorado.',
-    tipo: 'par', h: ['Lo pinto', 'rama por rama.'], fotos: ['arbol-a', 'arbol-b'], piezas: ['arbol', 'arbol'], rotulos: ['De frente', 'De lado'], precioUnico: true,
+    id: 'n2', slug: 'arbol-rama-por-rama', grupo: 'Campaña A · Navidad · Árbol', titulo: 'Árbol: pintado para ti, no en una fábrica',
+    v2: true, mundo: 'verde', nota: 'mira de cerca', hook: 'Pintado para ti, <i>no en una fábrica.</i>',
+    idea: 'Ángulo: hecho a mano. El primer plano del trazo (ramas rojas y verdes) es el protagonista, con el Árbol completo al lado.',
+    ganchos: ['Pintado para ti, no en una fábrica.', 'Mira de cerca: cada rama es a pincel.', 'Rama por rama, a mano.'],
     principales: [
-      'Pinto a pedido, cupos limitados: entrega el 23 y 24. Lo pinto rama por rama, con acrílicos y filo dorado: $127.500.',
-      'Lo pinto a pedido y, mientras haya cupo, lo entrego en mano el 23 y 24 de diciembre en Cajicá, Chía y Bogotá.\n\nCada rama, cada copo y el filo dorado los pinto a mano sobre madera. Por eso ningún árbol me queda igual a otro.\n\nÁrbol de Navidad, 17,5 × 12 cm, $127.500. Escríbeme por WhatsApp y te aparto el cupo.',
-      'Pinto a pedido, cupos limitados: entrega el 23 y 24 en Cajicá, Chía y Bogotá. Si buscas un regalo con alma, este árbol lo pinto pincelada por pincelada. $127.500.',
+      'Pedidos hasta el martes 22, entrega el 23 y 24. Mira de cerca: cada rama la pinto a mano, no sale de una fábrica. $127.500.',
+      'Lo pinto a pedido y lo entrego en mano el 23 y 24 de diciembre en Cajicá, Chía y Bogotá, mientras haya cupo. Recibo pedidos hasta el martes 22.\n\nAcércate a la foto: cada rama roja y verde, cada copo y el filo dorado los pinto con pincel sobre madera. Por eso no hay dos iguales.\n\nÁrbol de Navidad, 17,5 × 12 cm, $127.500. Escríbeme por WhatsApp.',
+      'Entrega el 23 y 24 en Cajicá, Chía y Bogotá. Si buscas un regalo con alma, este Árbol lo pinto pincelada por pincelada para ti. $127.500.',
     ],
-    titulos: ['Lo pinto rama por rama', 'Árbol de Navidad, $127.500', 'Hecho a mano por la artista'],
-    descripcion: 'A pedido · cupos limitados',
+    titulos: ['Pintado para ti, no en una fábrica', 'Cada rama, a pincel', 'Árbol de Navidad, $127.500'],
+    descripcion: 'Pedidos hasta el martes 22',
   },
   {
-    id: 'n3', slug: 'arbol-y-libreta', grupo: 'Campaña A · Navidad · Árbol', titulo: 'Combo Navidad: el Árbol y su libreta', tema: 'vino',
-    idea: 'La libreta solo como complemento: combo con el 10 % menos y la llegada real de la libreta dicha en la imagen.',
-    tipo: 'combo', h: ['El Árbol y', 'su libreta.'], fotos: ['arbol-a', 'libreta-arbol'], piezas: ['arbol', 'libreta'], nota: 'La libreta llega el 23 por la tarde',
+    id: 'n3', slug: 'arbol-y-libreta', grupo: 'Campaña A · Navidad · Árbol', titulo: 'Combo: esta Navidad, regala algo que dure',
+    v2: true, mundo: 'vino', nota: 'regalo doble', hook: 'Esta Navidad, <i>regala algo que dure.</i>',
+    idea: 'Ángulo: un regalo que dura. El Árbol y su libreta; la llegada real de la libreta se dice en la imagen.',
+    ganchos: ['Esta Navidad, regala algo que dure.', 'Un Árbol para la casa y una libreta para el año.', 'El Árbol y su libreta, juntos.'],
     principales: [
-      'El Árbol lo pinto a pedido para el 23 y 24; la libreta llega el 23 por la tarde. Juntos, $155.000 en vez de $172.500.',
-      'El Árbol en madera lo pinto a pedido y lo entrego en mano el 23 y 24 de diciembre, mientras haya cupo, en Cajicá, Chía y Bogotá. La libreta llega el 23 por la tarde.\n\nCada libreta tiene su figura hermana. Esta es la de Navidad: el Árbol pintado a mano ($127.500) y la libreta con mi pintura en la portada ($45.000). Juntos, $155.000.\n\nEscríbeme y te aparto el combo.',
-      'Pinto a pedido, cupos limitados: entrega el 23 y 24 en Cajicá, Chía y Bogotá. El Árbol pintado a mano y su libreta, juntos con el 10 % menos: $155.000.',
+      'Entrega el 23 y 24: el Árbol lo pinto a pedido y la libreta llega el 23 por la tarde. Juntos, $155.000 en vez de $172.500.',
+      'El Árbol en madera lo pinto a pedido y lo entrego en mano el 23 y 24 de diciembre en Cajicá, Chía y Bogotá, mientras haya cupo. La libreta llega el 23 por la tarde. Pedidos hasta el martes 22.\n\nUn regalo que dura: el Árbol para la casa, Navidad tras Navidad, y la libreta con mi pintura en la portada para escribir todo el año. Por separado, $172.500. Juntos, $155.000.\n\nEscríbeme y te aparto el combo.',
+      'Entrega el 23 y 24 en Cajicá, Chía y Bogotá. El Árbol pintado a mano y su libreta, juntos: $155.000. Pedidos hasta el martes 22.',
     ],
-    titulos: ['Árbol y libreta, $155.000', 'Juntos, con el 10 % menos', 'El combo de Navidad'],
+    titulos: ['Esta Navidad, regala algo que dure', 'Árbol y libreta, $155.000', 'El combo de Navidad'],
     descripcion: 'Por separado, $172.500',
   },
   {
-    id: 'n4', slug: 'media-luna', grupo: 'Campaña A · Navidad · Media Luna', titulo: 'Media Luna: noches de diciembre', tema: 'verde',
-    idea: 'La Media Luna sola, grande y con su precio.',
-    tipo: 'solo', h: ['Noches de diciembre,', 'pintadas a mano.'], fotos: ['luna-a'], piezas: ['luna'],
+    id: 'n4', slug: 'media-luna', grupo: 'Campaña A · Navidad · Media Luna', titulo: 'Media Luna: para mamá, que ya lo tiene todo',
+    v2: true, mundo: 'azul', nota: 'noches de diciembre', hook: 'Para mamá, <i>que ya lo tiene todo.</i>',
+    idea: 'Ángulo: el regalo para mamá. La Media Luna grande sobre el azul de diciembre, con el sello en su curva.',
+    ganchos: ['Para mamá, que ya lo tiene todo.', 'Para la que siempre dice que no quiere nada.', 'Noches de diciembre, pintadas a mano.'],
     principales: [
-      'Pinto a pedido, cupos limitados: entrega el 23 y 24 en Cajicá, Chía y Bogotá. Mi Media Luna Navideña: $127.500.',
-      'La pinto a pedido y la entrego en mano el 23 y 24 de diciembre en Cajicá, Chía y Bogotá, mientras haya cupo.\n\nLas noches de diciembre tienen algo especial y quise pintarlas: una media luna con ramas, copos y filo dorado, a mano sobre madera. Mide 16 × 14,5 cm. $127.500.\n\nEscríbeme por WhatsApp y te aparto el cupo.',
-      'La pinto a pedido y, mientras haya cupo, la entrego en mano el 23 y 24 en Cajicá, Chía y Bogotá. Un regalo para quien ama la Navidad tranquila, pintado por mí pincelada por pincelada. $127.500.',
+      'Pedidos hasta el martes 22, entrega en mano el 23 y 24. Para mamá, que ya lo tiene todo: mi Media Luna Navideña, $127.500.',
+      'La pinto a pedido y la entrego en mano el 23 y 24 de diciembre en Cajicá, Chía y Bogotá, mientras haya cupo. Pedidos hasta el martes 22.\n\nPara la mamá que ya lo tiene todo y siempre dice que no quiere nada: una media luna con ramas, copos y filo dorado, pintada a mano sobre madera. Mide 16 × 14,5 cm. $127.500.\n\nEscríbeme por WhatsApp y te aparto el cupo.',
+      'Entrega el 23 y 24 en Cajicá, Chía y Bogotá. Un regalo para mamá que no se repite, pintado por mí pincelada por pincelada. $127.500.',
     ],
-    titulos: ['Media Luna Navideña, $127.500', 'Noches de diciembre, a mano', 'A pedido, entrega el 23 y 24'],
-    descripcion: 'Cajicá, Chía y Bogotá',
+    titulos: ['Para mamá, que ya lo tiene todo', 'Media Luna Navideña, $127.500', 'Pedidos hasta el martes 22'],
+    descripcion: 'Entrega el 23 y 24',
   },
   {
-    id: 'n5', slug: 'arbol-y-media-luna', grupo: 'Campaña A · Navidad · Media Luna', titulo: 'La Navidad en dos piezas', tema: 'verde',
-    idea: 'Árbol y Media Luna juntos, mismo precio: para quien todavía no elige.',
-    tipo: 'par', h: ['La Navidad', 'en dos piezas.'], fotos: ['arbol-a', 'luna-a'], piezas: ['arbol', 'luna'],
+    id: 'n5', slug: 'arbol-y-media-luna', grupo: 'Campaña A · Navidad · Media Luna', titulo: 'Árbol y Media Luna: quedan pocos cupos para el 24',
+    v2: true, mundo: 'vino', nota: 'cupos limitados', hook: 'Quedan pocos cupos <i>para el 24.</i>',
+    idea: 'Ángulo: urgencia real. Las dos piezas juntas, cada una con su precio. Solo se enciende mientras el cupo de Navidad de verdad esté por llenarse.',
+    ganchos: ['Quedan pocos cupos para el 24.', 'La Navidad en dos piezas.', 'Árbol o Media Luna: ¿cuál te pinto?'],
     principales: [
-      'Pinto a pedido, cupos limitados: entrega el 23 y 24. Árbol de Navidad y Media Luna, pintados a mano: $127.500 cada uno.',
-      'Los pinto a pedido y los entrego en mano el 23 y 24 de diciembre en Cajicá, Chía y Bogotá, mientras haya cupo.\n\nEste año pinté dos piezas de Navidad: el Árbol y la Media Luna. Las dos a mano, con las mismas ramas rojas y verdes, para que se vean bien juntas o cada una en su lugar.\n\n$127.500 cada una. ¿Cuál te pinto?',
-      'Pinto a pedido y, mientras haya cupo, entrego en mano el 23 y 24 en Cajicá, Chía y Bogotá. Para la mesa de Nochebuena o para regalar: dos piezas pintadas por mí, $127.500 cada una.',
+      'Pedidos hasta el martes 22, entrega el 23 y 24. Quedan pocos cupos: Árbol o Media Luna, pintados a mano, $127.500 cada uno.',
+      'Pinto a pedido y entrego en mano el 23 y 24 de diciembre en Cajicá, Chía y Bogotá. Solo alcanzo a pintar unas cuantas antes de Navidad, y recibo pedidos hasta el martes 22.\n\nEl Árbol y la Media Luna llevan las mismas ramas rojas y verdes: se ven bien juntos o cada uno en su lugar. $127.500 cada uno.\n\n¿Cuál te pinto?',
+      'Entrega el 23 y 24 en Cajicá, Chía y Bogotá, y quedan pocos cupos. Para la mesa de Nochebuena o para regalar: $127.500 cada uno.',
     ],
-    titulos: ['La Navidad en dos piezas', '$127.500 cada una', 'Pintadas a mano por la artista'],
-    descripcion: 'A pedido · cupos limitados',
+    titulos: ['Quedan pocos cupos para el 24', 'Árbol o Media Luna, $127.500', '¿Cuál te pinto?'],
+    descripcion: 'Pedidos hasta el martes 22',
+  },
+  {
+    id: 'n6', slug: 'papa-noel', grupo: 'Campaña A · Navidad · Papá Noel', titulo: 'Papá Noel: este año llega pintado a mano',
+    v2: true, mundo: 'verde', nota: 'obra original', hook: 'Este año, Papá Noel <i>llega pintado a mano.</i>',
+    idea: 'Ángulo: confianza. Papá Noel grande, la foto de Esperanza pintando y el sello de obra original con certificado firmado.',
+    ganchos: ['Este año, Papá Noel llega pintado a mano.', 'Un Papá Noel que nadie más va a tener.', 'Lo pinto yo, con mi pincel y para ti.'],
+    principales: [
+      'Pedidos hasta el martes 22, entrega en mano el 23 y 24. Este año, Papá Noel llega pintado a mano por mí: $150.000.',
+      'Lo pinto a pedido y lo entrego en mano el 23 y 24 de diciembre en Cajicá, Chía y Bogotá, mientras haya cupo. Pedidos hasta el martes 22.\n\nMi Papá Noel lleva las mismas ramas rojas y verdes del Árbol y la Media Luna, pintadas a mano sobre madera. Es una obra original y va con certificado firmado. Mide 15,5 × 9 cm. $150.000.\n\nEscríbeme por WhatsApp y te aparto el cupo.',
+      'Entrega el 23 y 24 en Cajicá, Chía y Bogotá. Un Papá Noel que no sale de una fábrica: lo pinto yo, con certificado firmado. $150.000.',
+    ],
+    titulos: ['Papá Noel pintado a mano', 'Papá Noel, $150.000', 'Obra original, certificado firmado'],
+    descripcion: 'Entrega el 23 y 24',
+  },
+  {
+    id: 'n7', slug: 'trio-navidad', grupo: 'Campaña A · Navidad · Trío', titulo: 'Trío: la Navidad completa, pintada a mano',
+    v2: true, mundo: 'azul', nota: 'Árbol, Media Luna y Papá Noel', hook: 'La Navidad completa, <i>pintada a mano.</i>',
+    idea: 'Ángulo: la colección. Las tres piezas juntas con su precio de la tienda, sin precio de combo inventado.',
+    ganchos: ['La Navidad completa, pintada a mano.', 'Tres piezas, una sola artista.', 'Árbol, Media Luna y Papá Noel.'],
+    principales: [
+      'Pedidos hasta el martes 22, entrega el 23 y 24. Árbol, Media Luna y Papá Noel: la Navidad completa, pintada a mano por mí.',
+      'Las pinto a pedido y las entrego en mano el 23 y 24 de diciembre en Cajicá, Chía y Bogotá, mientras haya cupo. Pedidos hasta el martes 22.\n\nTres piezas con las mismas ramas rojas y verdes, para la mesa de Nochebuena o para repartir entre la familia: Árbol de Navidad $127.500, Media Luna $127.500 y Papá Noel $150.000.\n\nEscríbeme por WhatsApp: puedes pedir una, dos o las tres.',
+      'Entrega el 23 y 24 en Cajicá, Chía y Bogotá. Tres piezas, una sola artista: Árbol y Media Luna a $127.500, Papá Noel a $150.000.',
+    ],
+    titulos: ['La Navidad completa, pintada a mano', 'Árbol, Media Luna y Papá Noel', 'Tres piezas, una sola artista'],
+    descripcion: 'Pedidos hasta el martes 22',
   },
   {
     id: 'p1', slug: 'perro-sentado', grupo: 'Prueba B · Perros', titulo: 'Perros: para quien ama a su perro', tema: 'crema',
@@ -144,4 +179,4 @@ const FORMATOS = [
   { id: '9x16', cls: 'f916', w: 1080, h: 1920, uso: 'Historias y reels (9:16), zona segura de 250 px arriba y abajo' },
 ];
 
-module.exports = { FECHA, VERSION, CTA, money, P, COMBO, ENTREGA, ZONA, T, CONCEPTOS, FORMATOS };
+module.exports = { FECHA, VERSION, CTA, money, P, COMBO, ENTREGA, ZONA, FECHA_PEDIDOS, T, CONCEPTOS, FORMATOS };
