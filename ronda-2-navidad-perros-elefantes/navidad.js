@@ -72,7 +72,7 @@ function lupa(n, cx, cy, d, fx, fy, z = 1) {
   return `<div class="lupa" style="${px({ left: Math.round(cx - d / 2), top: Math.round(cy - d / 2), width: d, height: d, 'background-image': `url('${src(n)}')`, 'background-size': `${Math.round(W)}px ${Math.round(H)}px`, 'background-position': `${Math.round(d / 2 - px0)}px ${Math.round(d / 2 - py0)}px` })}"></div>`;
 }
 
-const sello = (x, y, d, rot = 8) => el('sello', `<div class="a" style="font-size:${Math.max(40, Math.round(d * .18))}px">pedidos</div><div class="b">hasta el</div><div class="c" style="font-size:${Math.max(40, Math.round(d * .18))}px">${FECHA_PEDIDOS.dia}</div>`,
+const sello = (x, y, d, rot = 8) => el('sello', `<div class="a" style="font-size:${Math.max(40, Math.round(d * .18))}px">pedidos</div><div class="b">hasta el</div><div class="c" style="font-size:${Math.max(40, Math.round(d * .18))}px">${FECHA_PEDIDOS.dia}</div><div class="b h">${FECHA_PEDIDOS.hora}</div>`,
   { left: x, top: y, width: d, height: d, transform: `rotate(${rot}deg)` });
 const cinta = (x, y, rot = -2.5, dos = true, sm = false) => el('cinta' + (sm ? ' sm' : ''), `<div class="a">Entrega a domicilio el 23 y 24</div>${dos ? '<div class="b">en Cajicá, Chía y Bogotá</div>' : ''}`,
   { left: x, top: y, transform: `rotate(${rot}deg)` });

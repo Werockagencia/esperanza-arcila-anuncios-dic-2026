@@ -38,7 +38,7 @@ function copyMd() {
 Pauta propuesta del 18 al 24 de diciembre de 2026 (ver \`comite-17-dic/ESTRATEGIA-SEMANA-NAVIDAD.md\`). Borrador de Copy para el OK de David y de Esperanza: nada se publica ni se pauta desde aquí.
 
 - Voz: Esperanza en primera persona, tuteando a sus clientas. Sin emojis, sin URL (el enlace va en el botón del anuncio y en el perfil), sin nombres de personas.
-- Fecha de entrega honesta desde la primera línea de cada texto: entrega a domicilio el 23 y 24 de diciembre en Cajicá, Chía y Bogotá. Fuera de la Sabana no se promete nada antes de Navidad. Esperanza pinta cada pieza a mano, con cupo de Navidad; pedidos hasta el martes 22 de diciembre (si el comité cambia la fecha, se cambia \`FECHA_PEDIDOS\` en \`datos.js\` y se corre \`node generar.js n\`).
+- Fecha de entrega honesta desde la primera línea de cada texto: entrega a domicilio el 23 y 24 de diciembre en Cajicá, Chía y Bogotá. Fuera de la Sabana no se promete nada antes de Navidad. Esperanza pinta cada pieza a mano, con cupo de Navidad; pedidos hasta el martes 22 de diciembre a las 6 p. m., confirmado por Esperanza; el domicilio se cobra aparte (si cambia la fecha, se cambia \`FECHA_PEDIDOS\` en \`datos.js\` y se corre \`node generar.js n\`).
 - Límites de Meta revisados por \`generar.js\`: texto principal 1 hasta ${LIM.principal1} caracteres, títulos hasta ${LIM.titulo}, descripción hasta ${LIM.descripcion}. Entre paréntesis, los caracteres de cada texto.
 - Llamada a la acción de todos los anuncios: **${CTA}**.
 - Precios de la tienda en vivo, consultados el 17 dic: Árbol $127.500, Media Luna $127.500, Papá Noel (en la tienda, Santa Claus) $150.000, Perro Sentado $190.000, Galgo $190.000, Elefante $150.000, Elefante Multicolor $147.500. Combo Árbol más libreta, $155.000 (por separado $172.500). El trío N7 muestra el precio de cada pieza: no hay precio de trío.
@@ -174,7 +174,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #3E7CC0;outline-offset:2p
  <div class="brand"><img src="../assets/brand/logo-mark.png" alt="">Esperanza Arcila</div>
  <h1>Ronda 2: Navidad con figuras y prueba perros contra elefantes</h1>
  <p class="lead">${CONCEPTOS.length} conceptos en tres formatos para Meta Ads (${total} imágenes PNG a tamaño real), con el copy de cada anuncio al lado. Pauta del jueves 17 al miércoles 23 de diciembre de 2026, $150.000 en 7 días: Campaña A de Navidad (Árbol, Media Luna y Papá Noel) y Prueba B, perros contra elefantes, que se decide el domingo 20 en la noche. Es un borrador de We Rock para el OK de David y de Esperanza: nada se publica, se pauta ni se envía desde aquí.</p>
- <div class="meta"><span>Árbol y Media Luna $127.500</span><span>Perros $190.000 · Elefantes desde $147.500</span><span>Entrega a domicilio 23 y 24: Cajicá, Chía y Bogotá</span><span>Llamada a la acción: ${esc(CTA)}</span><span class="warn">Por confirmar: qué piezas están pintadas y la fecha límite de pedido</span></div>
+ <div class="meta"><span>Árbol y Media Luna $127.500</span><span>Perros $190.000 · Elefantes desde $147.500</span><span>Entrega a domicilio 23 y 24: Cajicá, Chía y Bogotá</span><span>Llamada a la acción: ${esc(CTA)}</span><span>Pedidos hasta el martes 22 a las 6 p. m. · el domicilio se cobra aparte</span></div>
 </div>
 <nav class="idx" aria-label="Conceptos">${CONCEPTOS.map(c => `<a href="#${c.id}">${c.id.split('-')[0].toUpperCase()} · ${esc(c.titulo)}</a>`).join('')}</nav>
 <main>

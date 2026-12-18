@@ -17,13 +17,13 @@ Piezas: `png/esperanza_ad-a-cuatro-libretas_2026-12-19_v1_4x5.png`, `png/esperan
 **Textos principales**
 1. (109) Llegan el 23 de diciembre: cuatro libretas con mis pinturas en la portada, a $45.000 cada una. Solo tengo 22.
 
-2. (345) Las entrego a domicilio el 23 y 24 de diciembre en Cajicá, Chía y Bogotá; al resto del país llegan la primera semana de enero.
+2. (440) Las entrego a domicilio el 23 y 24 de diciembre en Cajicá, Chía y Bogotá; al resto del país llegan la primera semana de enero. El domicilio se cobra aparte. Para el 23 y 24, recibo pedidos hasta el martes 22 a las 6 p. m.
    
    Pinté cuatro mundos para sus portadas: Árbol de Navidad, Colibrí, Delfín y Dinosaurio. Cada libreta tiene 80 hojas, mide 19 × 14 cm y trae la portada plastificada. $45.000.
    
    Escríbeme por WhatsApp y te aparto la tuya.
 
-3. (221) Llegan el 23 de diciembre y son solo 22. Un regalo de $45.000 que se usa todos los días del año: una libreta con una de mis pinturas en la portada. Entrega a domicilio el 23 y 24 en Cajicá, Chía y Bogotá. ¿Cuál te aparto?
+3. (316) Llegan el 23 de diciembre y son solo 22. Un regalo de $45.000 que se usa todos los días del año: una libreta con una de mis pinturas en la portada. Entrega a domicilio el 23 y 24 en Cajicá, Chía y Bogotá. El domicilio se cobra aparte. Para el 23 y 24, recibo pedidos hasta el martes 22 a las 6 p. m. ¿Cuál te aparto?
 
 **Títulos**
 1. (19) 4 libretas, $45.000
@@ -45,13 +45,13 @@ Piezas: `png/esperanza_ad-b-arbol-libreta-arbol_2026-12-19_v1_4x5.png`, `png/esp
 **Textos principales**
 1. (97) Llega el 23 de diciembre: la libreta del Árbol de Navidad, con mi pintura en la portada. $45.000.
 
-2. (348) La entrego a domicilio el 23 y 24 de diciembre en Cajicá, Chía y Bogotá; al resto del país llega la primera semana de enero.
+2. (443) La entrego a domicilio el 23 y 24 de diciembre en Cajicá, Chía y Bogotá; al resto del país llega la primera semana de enero. El domicilio se cobra aparte. Para el 23 y 24, recibo pedidos hasta el martes 22 a las 6 p. m.
    
    En la portada está mi Árbol de Navidad, con sus ramas y sus frases para el año que viene. 80 hojas, 19 × 14 cm, portada plastificada. $45.000.
    
    Solo tengo 22 entre los cuatro diseños. Escríbeme por WhatsApp y te la aparto.
 
-3. (182) Llega el 23 de diciembre y cuesta $45.000: un detalle de Navidad que se queda en la mesa de noche todo el año. Entrega a domicilio el 23 y 24 en Cajicá, Chía y Bogotá. ¿Te la aparto?
+3. (277) Llega el 23 de diciembre y cuesta $45.000: un detalle de Navidad que se queda en la mesa de noche todo el año. Entrega a domicilio el 23 y 24 en Cajicá, Chía y Bogotá. El domicilio se cobra aparte. Para el 23 y 24, recibo pedidos hasta el martes 22 a las 6 p. m. ¿Te la aparto?
 
 **Títulos**
 1. (33) Libreta Árbol de Navidad, $45.000
@@ -73,13 +73,13 @@ Piezas: `png/esperanza_ad-b-colibri-libreta-colibri_2026-12-19_v1_4x5.png`, `png
 **Textos principales**
 1. (104) Llega el 23 de diciembre: la libreta del Colibrí, con mi pintura en la portada. $45.000 y solo tengo 22.
 
-2. (324) La entrego a domicilio el 23 y 24 de diciembre en Cajicá, Chía y Bogotá; al resto del país llega la primera semana de enero.
+2. (419) La entrego a domicilio el 23 y 24 de diciembre en Cajicá, Chía y Bogotá; al resto del país llega la primera semana de enero. El domicilio se cobra aparte. Para el 23 y 24, recibo pedidos hasta el martes 22 a las 6 p. m.
    
    En la portada está mi colibrí con las alas abiertas. Por dentro, 80 hojas para lo que quieras escribir. Mide 19 × 14 cm y la portada es plastificada. $45.000.
    
    Escríbeme por WhatsApp y te la aparto.
 
-3. (156) Llega el 23 de diciembre: una libreta para anotar lo bueno de cada día, por $45.000. Entrega a domicilio el 23 y 24 en Cajicá, Chía y Bogotá. ¿Te la aparto?
+3. (251) Llega el 23 de diciembre: una libreta para anotar lo bueno de cada día, por $45.000. Entrega a domicilio el 23 y 24 en Cajicá, Chía y Bogotá. El domicilio se cobra aparte. Para el 23 y 24, recibo pedidos hasta el martes 22 a las 6 p. m. ¿Te la aparto?
 
 **Títulos**
 1. (24) Libreta Colibrí, $45.000
@@ -101,13 +101,13 @@ Piezas: `png/esperanza_ad-b-delfin-libreta-delfin_2026-12-19_v1_4x5.png`, `png/e
 **Textos principales**
 1. (103) Llega el 23 de diciembre: la libreta del Delfín, con mi pintura en la portada. $45.000 y solo tengo 22.
 
-2. (346) La entrego a domicilio el 23 y 24 de diciembre en Cajicá, Chía y Bogotá; al resto del país llega la primera semana de enero.
+2. (441) La entrego a domicilio el 23 y 24 de diciembre en Cajicá, Chía y Bogotá; al resto del país llega la primera semana de enero. El domicilio se cobra aparte. Para el 23 y 24, recibo pedidos hasta el martes 22 a las 6 p. m.
    
    En la portada nada mi delfín, con una frase que me gusta: el mar nos enseña que cada ola es una nueva oportunidad para empezar. 80 hojas, 19 × 14 cm, portada plastificada. $45.000.
    
    Escríbeme por WhatsApp y te la aparto.
 
-3. (158) Llega el 23 de diciembre: una libreta para empezar 2027 con ideas nuevas, por $45.000. Entrega a domicilio el 23 y 24 en Cajicá, Chía y Bogotá. ¿Te la aparto?
+3. (253) Llega el 23 de diciembre: una libreta para empezar 2027 con ideas nuevas, por $45.000. Entrega a domicilio el 23 y 24 en Cajicá, Chía y Bogotá. El domicilio se cobra aparte. Para el 23 y 24, recibo pedidos hasta el martes 22 a las 6 p. m. ¿Te la aparto?
 
 **Títulos**
 1. (23) Libreta Delfín, $45.000
@@ -129,13 +129,13 @@ Piezas: `png/esperanza_ad-b-dinosaurio-libreta-dinosaurio_2026-12-19_v1_4x5.png`
 **Textos principales**
 1. (107) Llega el 23 de diciembre: la libreta del Dinosaurio, con mi pintura en la portada. $45.000 y solo tengo 22.
 
-2. (390) La entrego a domicilio el 23 y 24 de diciembre en Cajicá, Chía y Bogotá; al resto del país llega la primera semana de enero.
+2. (485) La entrego a domicilio el 23 y 24 de diciembre en Cajicá, Chía y Bogotá; al resto del país llega la primera semana de enero. El domicilio se cobra aparte. Para el 23 y 24, recibo pedidos hasta el martes 22 a las 6 p. m.
    
    En la portada está mi dinosaurio, entre mariposas y hojas: es un álbum de aventuras creativas. Un regalo para los niños de la casa, o para quien quiera imaginar en grande. 80 hojas, 19 × 14 cm, portada plastificada. $45.000.
    
    Escríbeme por WhatsApp y te la aparto.
 
-3. (173) Llega el 23 de diciembre: un regalo de $45.000 para los niños a los que les gusta dibujar y escribir. Entrega a domicilio el 23 y 24 en Cajicá, Chía y Bogotá. ¿Te la aparto?
+3. (268) Llega el 23 de diciembre: un regalo de $45.000 para los niños a los que les gusta dibujar y escribir. Entrega a domicilio el 23 y 24 en Cajicá, Chía y Bogotá. El domicilio se cobra aparte. Para el 23 y 24, recibo pedidos hasta el martes 22 a las 6 p. m. ¿Te la aparto?
 
 **Títulos**
 1. (27) Libreta Dinosaurio, $45.000
@@ -157,13 +157,13 @@ Piezas: `png/esperanza_ad-c-solo-22_2026-12-19_v1_4x5.png`, `png/esperanza_ad-c-
 **Textos principales**
 1. (108) Llegan el 23 de diciembre y son solo 22: libretas con mis pinturas en la portada, a $45.000. ¿Te aparto una?
 
-2. (384) Las recibo el 23 de diciembre en la tarde y las entrego a domicilio ese día y el 24 en Cajicá, Chía y Bogotá. Al resto del país salen el 26 y el 28, y llegan la primera semana de enero.
+2. (479) Las recibo el 23 de diciembre en la tarde y las entrego a domicilio ese día y el 24 en Cajicá, Chía y Bogotá. El domicilio se cobra aparte. Para el 23 y 24, recibo pedidos hasta el martes 22 a las 6 p. m. Al resto del país salen el 26 y el 28, y llegan la primera semana de enero.
    
    Son 22 libretas entre los cuatro diseños: Árbol de Navidad, Colibrí, Delfín y Dinosaurio. $45.000 cada una. Cuando se acaben, abro una lista para enero.
    
    Escríbeme por WhatsApp y te aparto la tuya.
 
-3. (164) Entrega a domicilio el 23 y 24 de diciembre en Cajicá, Chía y Bogotá; en otras ciudades, la primera semana de enero. Quedan 22 libretas de $45.000. ¿Cuál te guardo?
+3. (259) Entrega a domicilio el 23 y 24 de diciembre en Cajicá, Chía y Bogotá; en otras ciudades, la primera semana de enero. Quedan 22 libretas de $45.000. ¿Cuál te guardo? El domicilio se cobra aparte. Para el 23 y 24, recibo pedidos hasta el martes 22 a las 6 p. m.
 
 **Títulos**
 1. (25) Solo 22 libretas, $45.000
@@ -185,7 +185,7 @@ Piezas: `png/esperanza_ad-d-juntas-menos_2026-12-19_v1_4x5.png`, `png/esperanza_
 **Textos principales**
 1. (109) Las libretas llegan el 23 de diciembre. Si te llevas la libreta con su figura hermana, te hago el 10 % menos.
 
-2. (559) Las libretas llegan el 23 de diciembre y las entrego a domicilio el 23 y 24 en Cajicá, Chía y Bogotá. Las figuras las pinto a mano: antes de que pagues te confirmo si la tuya está lista o la fecha exacta en que te la entrego.
+2. (654) Las libretas llegan el 23 de diciembre y las entrego a domicilio el 23 y 24 en Cajicá, Chía y Bogotá. El domicilio se cobra aparte. Para el 23 y 24, recibo pedidos hasta el martes 22 a las 6 p. m. Las figuras las pinto a mano: antes de que pagues te confirmo si la tuya está lista o la fecha exacta en que te la entrego.
    
    Cada libreta tiene su figura de madera hermana, pintada por mí con el mismo mundo de la portada. Juntas:
    Navidad: $155.000 (por separado, $172.500)
@@ -195,7 +195,7 @@ Piezas: `png/esperanza_ad-d-juntas-menos_2026-12-19_v1_4x5.png`, `png/esperanza_
    
    Escríbeme por WhatsApp y te cuento cuál tengo lista.
 
-3. (138) Libretas desde el 23 de diciembre; de la figura te confirmo la fecha antes de que pagues. Libreta y figura hermana juntas, desde $155.000.
+3. (233) Libretas desde el 23 de diciembre; de la figura te confirmo la fecha antes de que pagues. Libreta y figura hermana juntas, desde $155.000. El domicilio se cobra aparte. Para el 23 y 24, recibo pedidos hasta el martes 22 a las 6 p. m.
 
 **Títulos**
 1. (29) Juntas, menos: desde $155.000
@@ -217,13 +217,13 @@ Piezas: `png/esperanza_ad-e-ano-por-escribir_2026-12-19_v1_4x5.png`, `png/espera
 **Textos principales**
 1. (124) Para estrenar 2027: libretas con mis pinturas en la portada, $45.000. Llegan el 23 de diciembre; a otras ciudades, en enero.
 
-2. (353) Las entrego a domicilio el 23 y 24 de diciembre en Cajicá, Chía y Bogotá; al resto del país llegan la primera semana de enero, justo para estrenar el año.
+2. (448) Las entrego a domicilio el 23 y 24 de diciembre en Cajicá, Chía y Bogotá; al resto del país llegan la primera semana de enero, justo para estrenar el año. El domicilio se cobra aparte. Para el 23 y 24, recibo pedidos hasta el martes 22 a las 6 p. m.
    
    Un regalo de Año Nuevo que se usa todo el año: agenda, diario o cuaderno de ideas, con una de mis pinturas en la portada. 80 hojas, 19 × 14 cm, $45.000.
    
    Escríbeme por WhatsApp y te aparto la tuya.
 
-3. (144) En otras ciudades llega la primera semana de enero, y el 23 y 24 de diciembre en Cajicá, Chía y Bogotá. Un año entero por escribir, por $45.000.
+3. (239) En otras ciudades llega la primera semana de enero, y el 23 y 24 de diciembre en Cajicá, Chía y Bogotá. El domicilio se cobra aparte. Para el 23 y 24, recibo pedidos hasta el martes 22 a las 6 p. m. Un año entero por escribir, por $45.000.
 
 **Títulos**
 1. (28) Un año por escribir, $45.000
