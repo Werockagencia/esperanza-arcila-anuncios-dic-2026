@@ -46,7 +46,7 @@ function solo(c, f, t) {
     el('h', `${c.h[0]}<em>${c.h[1]}</em>`, { left: 556, width: 444, top: 186, 'font-size': 64 }) +
     el('nm', P[k].n, { left: 556, top: 462 }) + el('price', pr, { left: 552, top: 512 }) +
     el('del', P[k].med + (P[k].fem ? '<br>Pintada a mano' : '<br>Pintado a mano'), { left: 556, top: 616, opacity: .8 }) +
-    el('del', 'Pinto a pedido<br>Entrega el 23 y 24<br>Cupos limitados', { left: 96, top: 812 }) +
+    el('del', 'Pintado a mano<br>Entrega el 23 y 24<br>Cupos limitados', { left: 96, top: 812 }) +
     pill({ right: 96, top: 848 });
   return fondo(t, true) + brand(280, t) + mid('kick', ZONA, 362) + titular(c.h, 408, 94) +
     lamina(c.fotos[0], 280, 672, 520) +
@@ -82,7 +82,7 @@ function par(c, f, t) {
     if (combo) s += mid('nota', c.nota, 812) +
       el('strike', 'Por separado <s>' + money(COMBO.suma) + '</s>', { left: 96, top: 878 }) + el('price', money(COMBO.precio), { left: 92, top: 924 }) + pill({ right: 96, top: 890 });
     else if (uno) s += mid('del', ENTREGA, 770) + el('price', pr, { left: 92, top: 880 }) + pill({ right: 96, top: 862 });
-    else s += el('del', 'Pinto a pedido<br>Entrega el 23 y 24<br>Cupos limitados', { left: 96, top: 836 }) + pill({ right: 96, top: 872 });
+    else s += el('del', 'Pintado a mano<br>Entrega el 23 y 24<br>Cupos limitados', { left: 96, top: 836 }) + pill({ right: 96, top: 872 });
     return s;
   }
   const w = 400, y = 700, xs = [110, 570], yb = y + 533 + 44;

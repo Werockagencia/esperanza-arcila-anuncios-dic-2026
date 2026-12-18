@@ -8,12 +8,12 @@ La estrategia está en `comite-17-dic/ESTRATEGIA-SEMANA-NAVIDAD.md` (carpeta loc
 
 33 imágenes PNG a tamaño real: 11 conceptos en 4:5 (1080 × 1350), 1:1 (1080 × 1080) y 9:16 (1080 × 1920). Cada una lleva precio real de la tienda y el botón de WhatsApp.
 
-**Navidad v2 (17 dic, en la tarde).** David pidió en el comité, a las 4 p. m.: «Mejoremos mucho los anuncios de Navidad». N1 a N5 se rehicieron y se sumaron N6 Papá Noel y N7 trío: pieza recortada grande con sombra real, fondo de acuarela de las guardas de las libretas en vino, verde noche y azul de diciembre con luz cálida y estrellas doradas, un gancho de regalo distinto por concepto, sello «pedidos hasta el martes 22» y cinta «Entrega en mano el 23 y 24 en Cajicá, Chía y Bogotá», precio grande y «Escríbeme por WhatsApp». Lámina de contacto: `lamina-navidad-v2.jpg`. La versión anterior (catálogo) quedó en `_respaldo/2026-12-17-1600-navidad-v1/`.
+**Navidad v2 (17 dic, en la tarde).** David pidió en el comité, a las 4 p. m.: «Mejoremos mucho los anuncios de Navidad». N1 a N5 se rehicieron y se sumaron N6 Papá Noel y N7 trío: pieza recortada grande con sombra real, fondo de acuarela de las guardas de las libretas en vino, verde noche y azul de diciembre con luz cálida y estrellas doradas, un gancho de regalo distinto por concepto, sello «pedidos hasta el martes 22» y cinta «Entrega a domicilio el 23 y 24 en Cajicá, Chía y Bogotá», precio grande y «Escríbeme por WhatsApp». Lámina de contacto: `lamina-navidad-v2.jpg`. La versión anterior (catálogo) quedó en `_respaldo/2026-12-17-1600-navidad-v1/`.
 
 | Concepto | Grupo | Pieza | Precio |
 |---|---|---|---|
 | N1 El regalo que nadie más va a tener | Campaña A · Árbol | Árbol con lupa sobre el trazo | $127.500 |
-| N2 Pintado para ti, no en una fábrica | Campaña A · Árbol | Primer plano de las ramas y el Árbol completo | $127.500 |
+| N2 Pintado a mano, no en una fábrica | Campaña A · Árbol | Primer plano de las ramas y el Árbol completo | $127.500 |
 | N3 Esta Navidad, regala algo que dure | Campaña A · Árbol | Combo Árbol más libreta Árbol | $155.000 (por separado $172.500) |
 | N4 Para mamá, que ya lo tiene todo | Campaña A · Media Luna | Media Luna Navideña | $127.500 |
 | N5 Quedan pocos cupos para el 24 | Campaña A · Media Luna | Árbol y Media Luna | $127.500 cada uno |
@@ -58,7 +58,7 @@ El detalle completo está en `comite-17-dic/ESTRATEGIA-SEMANA-NAVIDAD.md` (repo 
 
 ## Supuestos que se confirman en el comité
 
-- Esperanza pinta a pedido: las piezas de la pauta (Árbol, Media Luna, perros y elefantes) las escogió David y no dependen de inventario. En perros y elefantes la línea dice «Pinto a pedido · entrega el 23 y 24 · cupos limitados» (en 1:1, en tres renglones); en Navidad v2 van el sello y la cinta. El cupo de Navidad es lo que Esperanza alcance a pintar antes del 24; pasado el cupo, la entrega es en enero y se dice en el chat antes de cobrar. Si hay que cambiar la línea, se edita `ENTREGA` en `datos.js` y se corre `node generar.js`.
+- Cada pieza la pinta Esperanza a mano (corrección de Esperanza, 17 dic, 9:32 p. m.: «Cada pieza es pintada por mí a mano. No a pedido», y «entrega a domicilio» en lugar de «entrega en mano»). Las piezas de la pauta (Árbol, Media Luna, Papá Noel, perros y elefantes) las escogió David. En perros y elefantes la línea dice «Pintado a mano · entrega el 23 y 24 · cupos limitados» (en 1:1, en tres renglones); en Navidad v2 van el sello y la cinta «Entrega a domicilio el 23 y 24». Si hay más pedidos de los que alcanza a entregar el 24, la entrega es en enero y se dice en el chat antes de cobrar. Si hay que cambiar la línea, se edita `ENTREGA` en `datos.js` y se corre `node generar.js`.
 - Libretas: llegan el 23 y ya hay 3 encargadas (comité). La libreta solo aparece en el combo N3, con la nota «La libreta llega el 23 por la tarde». Si la logística falla, N3 no se enciende.
 - Fecha límite de pedido: martes 22 de diciembre en las piezas de Navidad (indicación de Dirección del 17 dic, 4 p. m.). Si el comité la cambia, se edita `FECHA_PEDIDOS` en `datos.js` y se corre `node generar.js n`. Perros y elefantes no la muestran.
 - Sin libretas personalizadas, sin emojis, sin voz clonada, sin datos de clientes.

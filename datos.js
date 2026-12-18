@@ -40,8 +40,8 @@ const CONCEPTOS = [
     idea: 'Las cuatro portadas juntas y un solo precio. Es la pieza madre de la campaña.',
     principales: [
       'Llegan el 23 de diciembre: cuatro libretas con mis pinturas en la portada, a $45.000 cada una. Solo tengo 22.',
-      'Las entrego en mano el 23 y 24 de diciembre en Cajicá, Chía y Bogotá; al resto del país llegan la primera semana de enero.\n\nPinté cuatro mundos para sus portadas: Árbol de Navidad, Colibrí, Delfín y Dinosaurio. Cada libreta tiene 80 hojas, mide 19 × 14 cm y trae la portada plastificada. $45.000.\n\nEscríbeme por WhatsApp y te aparto la tuya.',
-      'Llegan el 23 de diciembre y son solo 22. Un regalo de $45.000 que se usa todos los días del año: una libreta con una de mis pinturas en la portada. Entrega en mano el 23 y 24 en Cajicá, Chía y Bogotá. ¿Cuál te aparto?',
+      'Las entrego a domicilio el 23 y 24 de diciembre en Cajicá, Chía y Bogotá; al resto del país llegan la primera semana de enero.\n\nPinté cuatro mundos para sus portadas: Árbol de Navidad, Colibrí, Delfín y Dinosaurio. Cada libreta tiene 80 hojas, mide 19 × 14 cm y trae la portada plastificada. $45.000.\n\nEscríbeme por WhatsApp y te aparto la tuya.',
+      'Llegan el 23 de diciembre y son solo 22. Un regalo de $45.000 que se usa todos los días del año: una libreta con una de mis pinturas en la portada. Entrega a domicilio el 23 y 24 en Cajicá, Chía y Bogotá. ¿Cuál te aparto?',
     ],
     titulos: ['4 libretas, $45.000', 'Elige tu portada, $45.000', 'Solo 22 libretas, llegan el 23'],
     descripcion: 'Llegan el 23 de diciembre',
@@ -52,26 +52,26 @@ const CONCEPTOS = [
       arbol: {
         p: [
           'Llega el 23 de diciembre: la libreta del Árbol de Navidad, con mi pintura en la portada. $45.000.',
-          'La entrego en mano el 23 y 24 de diciembre en Cajicá, Chía y Bogotá; al resto del país llega la primera semana de enero.\n\nEn la portada está mi Árbol de Navidad, con sus ramas y sus frases para el año que viene. 80 hojas, 19 × 14 cm, portada plastificada. $45.000.\n\nSolo tengo 22 entre los cuatro diseños. Escríbeme por WhatsApp y te la aparto.',
-          'Llega el 23 de diciembre y cuesta $45.000: un detalle de Navidad que se queda en la mesa de noche todo el año. Entrega en mano el 23 y 24 en Cajicá, Chía y Bogotá. ¿Te la aparto?',
+          'La entrego a domicilio el 23 y 24 de diciembre en Cajicá, Chía y Bogotá; al resto del país llega la primera semana de enero.\n\nEn la portada está mi Árbol de Navidad, con sus ramas y sus frases para el año que viene. 80 hojas, 19 × 14 cm, portada plastificada. $45.000.\n\nSolo tengo 22 entre los cuatro diseños. Escríbeme por WhatsApp y te la aparto.',
+          'Llega el 23 de diciembre y cuesta $45.000: un detalle de Navidad que se queda en la mesa de noche todo el año. Entrega a domicilio el 23 y 24 en Cajicá, Chía y Bogotá. ¿Te la aparto?',
         ],
         t: ['Libreta Árbol de Navidad, $45.000', 'Para escribir la magia de la Navidad', 'Llega el 23 de diciembre'],
-        d: 'Entrega en mano el 23 y 24',
+        d: 'Entrega a domicilio el 23 y 24',
       },
       colibri: {
         p: [
           'Llega el 23 de diciembre: la libreta del Colibrí, con mi pintura en la portada. $45.000 y solo tengo 22.',
-          'La entrego en mano el 23 y 24 de diciembre en Cajicá, Chía y Bogotá; al resto del país llega la primera semana de enero.\n\nEn la portada está mi colibrí con las alas abiertas. Por dentro, 80 hojas para lo que quieras escribir. Mide 19 × 14 cm y la portada es plastificada. $45.000.\n\nEscríbeme por WhatsApp y te la aparto.',
-          'Llega el 23 de diciembre: una libreta para anotar lo bueno de cada día, por $45.000. Entrega en mano el 23 y 24 en Cajicá, Chía y Bogotá. ¿Te la aparto?',
+          'La entrego a domicilio el 23 y 24 de diciembre en Cajicá, Chía y Bogotá; al resto del país llega la primera semana de enero.\n\nEn la portada está mi colibrí con las alas abiertas. Por dentro, 80 hojas para lo que quieras escribir. Mide 19 × 14 cm y la portada es plastificada. $45.000.\n\nEscríbeme por WhatsApp y te la aparto.',
+          'Llega el 23 de diciembre: una libreta para anotar lo bueno de cada día, por $45.000. Entrega a domicilio el 23 y 24 en Cajicá, Chía y Bogotá. ¿Te la aparto?',
         ],
         t: ['Libreta Colibrí, $45.000', 'Para anotar lo bueno de cada día', 'Llega el 23 de diciembre'],
-        d: 'Entrega en mano el 23 y 24',
+        d: 'Entrega a domicilio el 23 y 24',
       },
       delfin: {
         p: [
           'Llega el 23 de diciembre: la libreta del Delfín, con mi pintura en la portada. $45.000 y solo tengo 22.',
-          'La entrego en mano el 23 y 24 de diciembre en Cajicá, Chía y Bogotá; al resto del país llega la primera semana de enero.\n\nEn la portada nada mi delfín, con una frase que me gusta: el mar nos enseña que cada ola es una nueva oportunidad para empezar. 80 hojas, 19 × 14 cm, portada plastificada. $45.000.\n\nEscríbeme por WhatsApp y te la aparto.',
-          'Llega el 23 de diciembre: una libreta para empezar 2027 con ideas nuevas, por $45.000. Entrega en mano el 23 y 24 en Cajicá, Chía y Bogotá. ¿Te la aparto?',
+          'La entrego a domicilio el 23 y 24 de diciembre en Cajicá, Chía y Bogotá; al resto del país llega la primera semana de enero.\n\nEn la portada nada mi delfín, con una frase que me gusta: el mar nos enseña que cada ola es una nueva oportunidad para empezar. 80 hojas, 19 × 14 cm, portada plastificada. $45.000.\n\nEscríbeme por WhatsApp y te la aparto.',
+          'Llega el 23 de diciembre: una libreta para empezar 2027 con ideas nuevas, por $45.000. Entrega a domicilio el 23 y 24 en Cajicá, Chía y Bogotá. ¿Te la aparto?',
         ],
         t: ['Libreta Delfín, $45.000', 'Para que tus ideas fluyan', 'Llega el 23 de diciembre'],
         d: '80 hojas, 19 × 14 cm',
@@ -79,8 +79,8 @@ const CONCEPTOS = [
       dinosaurio: {
         p: [
           'Llega el 23 de diciembre: la libreta del Dinosaurio, con mi pintura en la portada. $45.000 y solo tengo 22.',
-          'La entrego en mano el 23 y 24 de diciembre en Cajicá, Chía y Bogotá; al resto del país llega la primera semana de enero.\n\nEn la portada está mi dinosaurio, entre mariposas y hojas: es un álbum de aventuras creativas. Un regalo para los niños de la casa, o para quien quiera imaginar en grande. 80 hojas, 19 × 14 cm, portada plastificada. $45.000.\n\nEscríbeme por WhatsApp y te la aparto.',
-          'Llega el 23 de diciembre: un regalo de $45.000 para los niños a los que les gusta dibujar y escribir. Entrega en mano el 23 y 24 en Cajicá, Chía y Bogotá. ¿Te la aparto?',
+          'La entrego a domicilio el 23 y 24 de diciembre en Cajicá, Chía y Bogotá; al resto del país llega la primera semana de enero.\n\nEn la portada está mi dinosaurio, entre mariposas y hojas: es un álbum de aventuras creativas. Un regalo para los niños de la casa, o para quien quiera imaginar en grande. 80 hojas, 19 × 14 cm, portada plastificada. $45.000.\n\nEscríbeme por WhatsApp y te la aparto.',
+          'Llega el 23 de diciembre: un regalo de $45.000 para los niños a los que les gusta dibujar y escribir. Entrega a domicilio el 23 y 24 en Cajicá, Chía y Bogotá. ¿Te la aparto?',
         ],
         t: ['Libreta Dinosaurio, $45.000', 'Para imaginar en grande', 'Un regalo para niños, $45.000'],
         d: 'Llega el 23 de diciembre',
@@ -97,8 +97,8 @@ const CONCEPTOS = [
     idea: 'Urgencia honesta: cuántas hay, cuándo llegan y dónde se entregan. Nada que no se pueda cumplir.',
     principales: [
       'Llegan el 23 de diciembre y son solo 22: libretas con mis pinturas en la portada, a $45.000. ¿Te aparto una?',
-      'Las recibo el 23 de diciembre en la tarde y las entrego en mano ese día y el 24 en Cajicá, Chía y Bogotá. Al resto del país salen el 26 y el 28, y llegan la primera semana de enero.\n\nSon 22 libretas entre los cuatro diseños: Árbol de Navidad, Colibrí, Delfín y Dinosaurio. $45.000 cada una. Cuando se acaben, abro una lista para enero.\n\nEscríbeme por WhatsApp y te aparto la tuya.',
-      'Entrega en mano el 23 y 24 de diciembre en Cajicá, Chía y Bogotá; en otras ciudades, la primera semana de enero. Quedan 22 libretas de $45.000. ¿Cuál te guardo?',
+      'Las recibo el 23 de diciembre en la tarde y las entrego a domicilio ese día y el 24 en Cajicá, Chía y Bogotá. Al resto del país salen el 26 y el 28, y llegan la primera semana de enero.\n\nSon 22 libretas entre los cuatro diseños: Árbol de Navidad, Colibrí, Delfín y Dinosaurio. $45.000 cada una. Cuando se acaben, abro una lista para enero.\n\nEscríbeme por WhatsApp y te aparto la tuya.',
+      'Entrega a domicilio el 23 y 24 de diciembre en Cajicá, Chía y Bogotá; en otras ciudades, la primera semana de enero. Quedan 22 libretas de $45.000. ¿Cuál te guardo?',
     ],
     titulos: ['Solo 22 libretas, $45.000', 'Entrega el 23 y 24 en la Sabana', 'Llegan el 23 de diciembre'],
     descripcion: 'Hasta agotar existencias',
@@ -108,7 +108,7 @@ const CONCEPTOS = [
     idea: 'La libreta con su figura de madera hermana, con el 10 % menos y el precio redondo del combo.',
     principales: [
       'Las libretas llegan el 23 de diciembre. Si te llevas la libreta con su figura hermana, te hago el 10 % menos.',
-      'Las libretas llegan el 23 de diciembre y las entrego en mano el 23 y 24 en Cajicá, Chía y Bogotá. Las figuras las pinto a mano: antes de que pagues te confirmo si la tuya está lista o la fecha exacta en que te la entrego.\n\nCada libreta tiene su figura de madera hermana, pintada por mí con el mismo mundo de la portada. Juntas:\nNavidad: $155.000 (por separado, $172.500)\nColibrí: $175.000 (por separado, $195.000)\nDelfín: $193.000 (por separado, $215.000)\nDinosaurio: $193.000 (por separado, $215.000)\n\nEscríbeme por WhatsApp y te cuento cuál tengo lista.',
+      'Las libretas llegan el 23 de diciembre y las entrego a domicilio el 23 y 24 en Cajicá, Chía y Bogotá. Las figuras las pinto a mano: antes de que pagues te confirmo si la tuya está lista o la fecha exacta en que te la entrego.\n\nCada libreta tiene su figura de madera hermana, pintada por mí con el mismo mundo de la portada. Juntas:\nNavidad: $155.000 (por separado, $172.500)\nColibrí: $175.000 (por separado, $195.000)\nDelfín: $193.000 (por separado, $215.000)\nDinosaurio: $193.000 (por separado, $215.000)\n\nEscríbeme por WhatsApp y te cuento cuál tengo lista.',
       'Libretas desde el 23 de diciembre; de la figura te confirmo la fecha antes de que pagues. Libreta y figura hermana juntas, desde $155.000.',
     ],
     titulos: ['Juntas, menos: desde $155.000', 'Libreta y figura, 10 % menos', 'Combo Navidad, $155.000'],
@@ -119,7 +119,7 @@ const CONCEPTOS = [
     idea: 'Regalo de Año Nuevo y agenda 2027, para el que no alcanza a recibir antes del 24. Con Esperanza pintando.',
     principales: [
       'Para estrenar 2027: libretas con mis pinturas en la portada, $45.000. Llegan el 23 de diciembre; a otras ciudades, en enero.',
-      'Las entrego en mano el 23 y 24 de diciembre en Cajicá, Chía y Bogotá; al resto del país llegan la primera semana de enero, justo para estrenar el año.\n\nUn regalo de Año Nuevo que se usa todo el año: agenda, diario o cuaderno de ideas, con una de mis pinturas en la portada. 80 hojas, 19 × 14 cm, $45.000.\n\nEscríbeme por WhatsApp y te aparto la tuya.',
+      'Las entrego a domicilio el 23 y 24 de diciembre en Cajicá, Chía y Bogotá; al resto del país llegan la primera semana de enero, justo para estrenar el año.\n\nUn regalo de Año Nuevo que se usa todo el año: agenda, diario o cuaderno de ideas, con una de mis pinturas en la portada. 80 hojas, 19 × 14 cm, $45.000.\n\nEscríbeme por WhatsApp y te aparto la tuya.',
       'En otras ciudades llega la primera semana de enero, y el 23 y 24 de diciembre en Cajicá, Chía y Bogotá. Un año entero por escribir, por $45.000.',
     ],
     titulos: ['Un año por escribir, $45.000', 'Tu libreta para 2027', 'Regalo de Año Nuevo, $45.000'],

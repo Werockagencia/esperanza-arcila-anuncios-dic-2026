@@ -74,7 +74,7 @@ function lupa(n, cx, cy, d, fx, fy, z = 1) {
 
 const sello = (x, y, d, rot = 8) => el('sello', `<div class="a" style="font-size:${Math.max(40, Math.round(d * .18))}px">pedidos</div><div class="b">hasta el</div><div class="c" style="font-size:${Math.max(40, Math.round(d * .18))}px">${FECHA_PEDIDOS.dia}</div>`,
   { left: x, top: y, width: d, height: d, transform: `rotate(${rot}deg)` });
-const cinta = (x, y, rot = -2.5, dos = true, sm = false) => el('cinta' + (sm ? ' sm' : ''), `<div class="a">Entrega en mano el 23 y 24</div>${dos ? '<div class="b">en Cajicá, Chía y Bogotá</div>' : ''}`,
+const cinta = (x, y, rot = -2.5, dos = true, sm = false) => el('cinta' + (sm ? ' sm' : ''), `<div class="a">Entrega a domicilio el 23 y 24</div>${dos ? '<div class="b">en Cajicá, Chía y Bogotá</div>' : ''}`,
   { left: x, top: y, transform: `rotate(${rot}deg)` });
 const precio = (k, x, y, o = {}) => el('pv' + (o.r ? ' r' : ''), `${o.sinNombre ? '' : `<div class="n">${o.nombre || P[k].n}</div>`}<div class="p" style="${o.ps ? `font-size:${o.ps}px` : ''}">${o.valor || money(P[k].p)}</div>${o.m === false ? '' : `<div class="m">${o.m || P[k].med}</div>`}`,
   o.r ? { right: x, top: y } : { left: x, top: y });

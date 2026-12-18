@@ -112,7 +112,7 @@ function B(fmt, k) {
 function Cc(fmt) {
   const L = ORDEN.map(k => LIBRETAS[k]);
   const list = (x, y, w, items) => `<div class="list" style="${css({ left: x, top: y, width: w, color: C.cream })}">${items.map((t, i) => `<div><i style="background:${[C.teal, C.pink, C.yellow][i]}"></i><span>${t}</span></div>`).join('')}</div>`;
-  const items = ['<b>Llegan el 23 de diciembre</b>', 'En mano el 23 y 24: Cajicá, Chía y Bogotá', 'Resto del país: primera semana de enero'];
+  const items = ['<b>Llegan el 23 de diciembre</b>', 'A domicilio el 23 y 24: Cajicá, Chía y Bogotá', 'Resto del país: primera semana de enero'];
   const bandO = { bg: C.cream, fg: C.ink, b1: '$45.000 cada una', b2: 'Hasta agotar existencias', pbg: C.tealD, pfg: C.cream };
   if (fmt === 'f45') return {
     bg: C.ink,

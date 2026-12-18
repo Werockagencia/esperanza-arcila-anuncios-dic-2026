@@ -38,7 +38,7 @@ function copyMd() {
 Pauta propuesta del 18 al 24 de diciembre de 2026 (ver \`comite-17-dic/ESTRATEGIA-SEMANA-NAVIDAD.md\`). Borrador de Copy para el OK de David y de Esperanza: nada se publica ni se pauta desde aquí.
 
 - Voz: Esperanza en primera persona, tuteando a sus clientas. Sin emojis, sin URL (el enlace va en el botón del anuncio y en el perfil), sin nombres de personas.
-- Fecha de entrega honesta desde la primera línea de cada texto: entrega en mano el 23 y 24 de diciembre en Cajicá, Chía y Bogotá. Fuera de la Sabana no se promete nada antes de Navidad. Esperanza pinta a pedido, con cupo de Navidad; pedidos hasta el martes 22 de diciembre (si el comité cambia la fecha, se cambia \`FECHA_PEDIDOS\` en \`datos.js\` y se corre \`node generar.js n\`).
+- Fecha de entrega honesta desde la primera línea de cada texto: entrega a domicilio el 23 y 24 de diciembre en Cajicá, Chía y Bogotá. Fuera de la Sabana no se promete nada antes de Navidad. Esperanza pinta cada pieza a mano, con cupo de Navidad; pedidos hasta el martes 22 de diciembre (si el comité cambia la fecha, se cambia \`FECHA_PEDIDOS\` en \`datos.js\` y se corre \`node generar.js n\`).
 - Límites de Meta revisados por \`generar.js\`: texto principal 1 hasta ${LIM.principal1} caracteres, títulos hasta ${LIM.titulo}, descripción hasta ${LIM.descripcion}. Entre paréntesis, los caracteres de cada texto.
 - Llamada a la acción de todos los anuncios: **${CTA}**.
 - Precios de la tienda en vivo, consultados el 17 dic: Árbol $127.500, Media Luna $127.500, Papá Noel (en la tienda, Santa Claus) $150.000, Perro Sentado $190.000, Galgo $190.000, Elefante $150.000, Elefante Multicolor $147.500. Combo Árbol más libreta, $155.000 (por separado $172.500). El trío N7 muestra el precio de cada pieza: no hay precio de trío.
@@ -72,11 +72,11 @@ ${c.titulos.map((t, i) => `${i + 1}. (${t.length}) ${t}`).join('\n')}
 - Campaña A, Navidad con Papá Noel (objetivo conversaciones de WhatsApp, Cajicá, Chía y Bogotá): N1 a N7. Remarketing: N1, N4, N6 y N7.
 - N5 dice "Quedan pocos cupos para el 24": se enciende solo cuando el cupo de Navidad de verdad esté por llenarse, y se apaga cuando se llene.
 - Prueba B: conjunto Perros (P1 y P2) y conjunto Elefantes (E1 y E2), mismo presupuesto diario, mismo público, mismas ubicaciones. Se decide a las 72 horas, el domingo 20 en la noche, por costo por conversación iniciada; el ganador se lleva el presupuesto de la prueba.
-- Las piezas se pintan a pedido y no dependen de inventario. Cuando se llena el cupo de Navidad, los anuncios siguen y la entrega de los pedidos nuevos pasa a enero; se dice en el chat antes de cobrar. Si hay que cambiar la línea de entrega, se edita \`ENTREGA\` en \`datos.js\` y se corre \`node generar.js\`.
+- Cada pieza la pinta Esperanza a mano. Cuando se llena el cupo de Navidad, los anuncios siguen y la entrega de los pedidos nuevos pasa a enero; se dice en el chat antes de cobrar. Si hay que cambiar la línea de entrega, se edita \`ENTREGA\` en \`datos.js\` y se corre \`node generar.js\`.
 - En el destino de WhatsApp, el mensaje de bienvenida debe traer precio, foto y una pregunta ("¿te aparto el cupo?").
 
 ## Segmentación: solo Colombia (decisión de David en el comité, 17 de diciembre, 3:55 p. m.)
-- La razón: ya llegó una consulta desde Ecuador, y la entrega en mano es solo en Cajicá, Chía y Bogotá.
+- La razón: ya llegó una consulta desde Ecuador, y la entrega a domicilio es solo en Cajicá, Chía y Bogotá.
 - Vale para los cuatro conjuntos: Navidad, Perros, Elefantes y remarketing. El remarketing también, porque esos públicos personalizados incluyen gente de afuera.
 - Ubicación: solo la zona de entrega. Cajicá y Chía con un pin y radio, y Bogotá con un pin y radio que cubra la ciudad. Antes de publicar se mira el mapa: ningún círculo se sale de la Sabana.
 - Tipo de ubicación: David pidió "Personas que viven en esta ubicación" y no "viven o estuvieron recientemente". Meta quitó esa opción en 2023 y hoy solo deja "viven o estuvieron recientemente". Si aparece en el menú, se escoge; si no, el cierre lo hacen la zona pequeña, el idioma y la revisión del +57.
@@ -174,7 +174,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #3E7CC0;outline-offset:2p
  <div class="brand"><img src="../assets/brand/logo-mark.png" alt="">Esperanza Arcila</div>
  <h1>Ronda 2: Navidad con figuras y prueba perros contra elefantes</h1>
  <p class="lead">${CONCEPTOS.length} conceptos en tres formatos para Meta Ads (${total} imágenes PNG a tamaño real), con el copy de cada anuncio al lado. Pauta del jueves 17 al miércoles 23 de diciembre de 2026, $150.000 en 7 días: Campaña A de Navidad (Árbol, Media Luna y Papá Noel) y Prueba B, perros contra elefantes, que se decide el domingo 20 en la noche. Es un borrador de We Rock para el OK de David y de Esperanza: nada se publica, se pauta ni se envía desde aquí.</p>
- <div class="meta"><span>Árbol y Media Luna $127.500</span><span>Perros $190.000 · Elefantes desde $147.500</span><span>Entrega en mano 23 y 24: Cajicá, Chía y Bogotá</span><span>Llamada a la acción: ${esc(CTA)}</span><span class="warn">Por confirmar: qué piezas están pintadas y la fecha límite de pedido</span></div>
+ <div class="meta"><span>Árbol y Media Luna $127.500</span><span>Perros $190.000 · Elefantes desde $147.500</span><span>Entrega a domicilio 23 y 24: Cajicá, Chía y Bogotá</span><span>Llamada a la acción: ${esc(CTA)}</span><span class="warn">Por confirmar: qué piezas están pintadas y la fecha límite de pedido</span></div>
 </div>
 <nav class="idx" aria-label="Conceptos">${CONCEPTOS.map(c => `<a href="#${c.id}">${c.id.split('-')[0].toUpperCase()} · ${esc(c.titulo)}</a>`).join('')}</nav>
 <main>

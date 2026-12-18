@@ -38,7 +38,7 @@ function copyMd() {
 Campaña 1 de Navidad, pauta del 19 al 25 de diciembre de 2026. Borrador de Copy para el OK de David y de Esperanza: nada se publica ni se pauta desde aquí.
 
 - Voz: Esperanza en primera persona, tuteando a sus clientas. Sin emojis, sin URL (el enlace va en el botón del anuncio y en el perfil), sin nombres de personas.
-- Fecha de entrega honesta desde la primera línea de cada texto: llegan el 23 de diciembre; entrega en mano el 23 y 24 en Cajicá, Chía y Bogotá; resto del país, primera semana de enero.
+- Fecha de entrega honesta desde la primera línea de cada texto: llegan el 23 de diciembre; entrega a domicilio el 23 y 24 en Cajicá, Chía y Bogotá; resto del país, primera semana de enero.
 - Límites de Meta revisados por \`generar.js\`: texto principal 1 hasta ${LIM.principal1} caracteres, títulos hasta ${LIM.titulo}, descripción hasta ${LIM.descripcion}. Entre paréntesis, los caracteres de cada texto.
 - Llamada a la acción de todos los anuncios: **${CTA}**.
 - Precio de la libreta: $45.000 (por confirmar con Esperanza frente a los $55.000 de la tienda para la hoja rayada por ambos lados).
@@ -157,7 +157,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #3E7CC0;outline-offset:2p
  <div class="brand"><img src="assets/brand/logo-mark.png" alt="">Esperanza Arcila</div>
  <h1>Anuncios de la libreta de $45.000, Campaña 1 de Navidad</h1>
  <p class="lead">${CONCEPTOS.length} conceptos en tres formatos para Meta Ads (${total} imágenes PNG a tamaño real), con el copy de cada anuncio al lado. Pauta prevista del 19 al 25 de diciembre de 2026. Es un borrador de We Rock para el OK de David y de Esperanza: nada se publica, se pauta ni se envía desde aquí.</p>
- <div class="meta"><span>Libreta $45.000</span><span>Solo 22 · llegan el 23 de diciembre</span><span>Entrega en mano 23 y 24: Cajicá, Chía y Bogotá</span><span>Llamada a la acción: ${esc(CTA)}</span><span class="warn">Por confirmar: precio $45.000 frente a $55.000</span></div>
+ <div class="meta"><span>Libreta $45.000</span><span>Solo 22 · llegan el 23 de diciembre</span><span>Entrega a domicilio 23 y 24: Cajicá, Chía y Bogotá</span><span>Llamada a la acción: ${esc(CTA)}</span><span class="warn">Por confirmar: precio $45.000 frente a $55.000</span></div>
 </div>
 <nav class="idx" aria-label="Conceptos">${CONCEPTOS.map(c => `<a href="#${c.id}">${c.id.split('-')[0].toUpperCase()} · ${esc(c.titulo)}</a>`).join('')}</nav>
 <main>
